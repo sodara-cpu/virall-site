@@ -546,5 +546,49 @@
   ],
   "blur": "data:image/webp;base64,UklGRkQBAABXRUJQVlA4IDgBAABQBwCdASoYACoAPu1srVCppiQiqqgBMB2JZQC4NbPW1xokJTOzZMlm9Fx9/hxovhOFvbpnorio9ucYova/LPhDGuDAAP5FJzYWTlNCR7p7k0odl+XoY0CVPeOKiwK7VRN150y7X+aOlireAg1werN7hXMEXMNWMM42PxflBddoPlH+/HYIJOzayTQe8pIfC7Qenkjlz9tOHRroPcaZ3RWYZGESSIJiRXSFqvMJFoFzr4btLF2LwyRUgwtfK6KCC1Xi+2zk35/z2BfpOUn+sh53US8f7fh+ukieWvVKL/m8zZQkfbLDx0JNk2G0DkD0ofjAh2h5/rgNHxvspyl9/RkN0D9ZkRdd5gSs5IiEAwkmtv9bjl3aXrY5JzAvM210DNG/HUFCymBKpwewMtEhDvbVnIyA7DgAAAA=",
   "hash": "68abc419efe951e9d5c8637db95275343d3a0418"
+ },
+ "auto_addi_ba_tirailleur_1": {
+  "w": 1536,
+  "h": 2720,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACQBgCdASoYACoAPu1iq08ppSOiMBVaqTAdiWcAzjguYJm04fSBZpJi7NpqRkNidxy+Nt3+hCsCyKZEd/JAAP7eEst/+9Y1gGRFr1PCbUD16zTOS2FetzWMxsYyxQr7QS5ESWL++jehz0GZm8dGpErC8lNlY/dkJNmnb/H85SZb1yJnKWGSIAFNuwGBgTMCzh09vXjpBxufirPXMZGfbQpU29mNVU7Ayf1s2rlAglNszxlt3wTAAA==",
+  "hash": "9137b8caf239eb07b63def93d4d337638a511f56"
+ },
+ "auto_addi_ba_tirailleur_2": {
+  "w": 1536,
+  "h": 2720,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAQBgCdASoYACoAPu1wsVKppiSipWmZMB2JZwDRCBvrkO1EbVvPrXz37E2/9C4a2IeHozVDBqQm0AAA/rvwesHrbCkeiaSSbeN5MbHuM2sDDjr7EE4kkuGJIZC6WTHr23G2kqXBGtu2Cli/FXjVd3y7E9ixmpDB++DT7iQaprNlamNzHokdO8WcvRtp1IVh58xY9WNp9c3ElQvOyHkYdW09VXum6WCpgoJ+urSbCWlRf+xi43UYEvGAMpEeHaPrx2EMPPeaAAA=",
+  "hash": "93c343ac2cd69c3049f0224948dc18ccdfdb2ac0"
+ },
+ "auto_roland_garros_aviateur_1": {
+  "w": 1536,
+  "h": 2720,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAAAwBgCdASoYACoAPu1kqU2ppaQiKq35MB2JZwDRvA99U4nPKIf03bD9QMJl/tdt8NuecJXiBka5THAAAP7r/6mnSjGLr6i93M0IWbbkd3NiRR8eM5XzneHo47AECjqaTbqzx6mUi4d1mN6PzRbE0fzQcgPWQpOuQp/IsrIWhZV3tWsuf75U/6hnIVf1adGk+Wb14LnyeidQDV5pdFl+FFM09reO/FngPlgU8G2j0pGB4lKFKBZmewiTVwvfxw0w9EdQXQFmv9j5GBAqMa2tFYbZxrlFFAAA",
+  "hash": "676602c822f52a6f88b453d91d708d4ad8c5c270"
+ },
+ "auto_roland_garros_aviateur_2": {
+  "w": 1536,
+  "h": 2720,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRg4BAABXRUJQVlA4IAIBAADwBgCdASoYACoAPu1mqU6ppaOiKqwBMB2JaQAFFQHyvjhtbROPXUcJR06VA37kHByeeAsCmxGdMZEDmuZQstFQAPzl5u4VbTJj8hDMnTgqPtrOp/mLezxx43H+KjQOXRd36rAiB4vrfDKYCInt1ebf3s1hpIo0cmw7eO4CY/v4Habib0a3MSLgJhwkvpePtztTGCdKoYMnL7VAgsBQHm1guf1YmpbwRS1q9UY+P4Upk8reyFXlMzMt4RztbFoQIOfUqlHRxVZmMrd6Fw5Wo6r359YDHgmMv/Se3+kLEHAI33C+YKce2aRz2qY8j883JpVdVqpKbc59vaU+GXfR0ZjgAAA=",
+  "hash": "63f0398e5233b5273f1f37c1b3ad9fdd8d983aaf"
  }
 }

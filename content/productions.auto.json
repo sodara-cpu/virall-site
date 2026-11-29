@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-28T03:07:01.362Z",
+ "genere_le": "2026-11-29T03:07:01.577Z",
  "productions": [
   {
    "slug": "lady-be-good-1943",
@@ -78,12 +78,64 @@
    "publishedAt": null,
    "image": "auto_lal_bihari_mort_vivant_1",
    "links": []
+  },
+  {
+   "slug": "roland-garros-aviateur",
+   "brand": "epoques",
+   "title": {
+    "fr": "Vous dites son nom chaque printemps sans le savoir",
+    "en": "Vous dites son nom chaque printemps sans le savoir"
+   },
+   "summary": {
+    "fr": "Février 1918. Deux prisonniers français sortent d'un camp allemand déguisés en officiers allemands, dans des uniformes cousus avec du drap de l'armée française. L'un d'eux est l'aviateur le plus célèbre de France : le premier à avoir traversé la Méditerranée en avion, en 1913. Capturé en avril 1915, il passe trois ans en captivité et y écrit ses Mémoires. Après l'évasion, il refuse un poste à l'abri et retourne au combat malgré une vue affaiblie. Il est abattu le 5 octobre 1918 près de Vouziers, la veille de ses 30 ans, cinq semaines avant l'armistice. En 1928, le nouveau stade de tennis de Paris reçoit son nom : Roland Garros.",
+    "en": "Février 1918. Deux prisonniers français sortent d'un camp allemand déguisés en officiers allemands, dans des uniformes cousus avec du drap de l'armée française. L'un d'eux est l'aviateur le plus célèbre de France : le premier à avoir traversé la Méditerranée en avion, en 1913. Capturé en avril 1915, il passe trois ans en captivité et y écrit ses Mémoires. Après l'évasion, il refuse un poste à l'abri et retourne au combat malgré une vue affaiblie. Il est abattu le 5 octobre 1918 près de Vouziers, la veille de ses 30 ans, cinq semaines avant l'armistice. En 1928, le nouveau stade de tennis de Paris reçoit son nom : Roland Garros."
+   },
+   "period": {
+    "fr": "1913 – 1928",
+    "en": "1913 – 1928"
+   },
+   "category": {
+    "fr": "Histoire",
+    "en": "History"
+   },
+   "format": "vertical",
+   "durationSec": 90,
+   "status": "soon",
+   "publishedAt": null,
+   "image": "auto_roland_garros_aviateur_1",
+   "links": []
+  },
+  {
+   "slug": "addi-ba-tirailleur",
+   "brand": "epoques",
+   "title": {
+    "fr": "Torturé par les nazis, il n'a donné aucun nom",
+    "en": "Torturé par les nazis, il n'a donné aucun nom"
+   },
+   "summary": {
+    "fr": "Torturé par les nazis, il n'a donné aucun nom. Qui protégeait-il ? Addi Bâ, tirailleur guinéen, a aidé à créer le premier maquis des Vosges. Fusillé à Épinal le 18 décembre 1943.",
+    "en": "Torturé par les nazis, il n'a donné aucun nom. Qui protégeait-il ? Addi Bâ, tirailleur guinéen, a aidé à créer le premier maquis des Vosges. Fusillé à Épinal le 18 décembre 1943."
+   },
+   "period": {
+    "fr": "1943",
+    "en": "1943"
+   },
+   "category": {
+    "fr": "Histoire",
+    "en": "History"
+   },
+   "format": "vertical",
+   "durationSec": 89,
+   "status": "soon",
+   "publishedAt": null,
+   "image": "auto_addi_ba_tirailleur_1",
+   "links": []
   }
  ],
  "sources": {
   "lady-be-good-1943": {
    "status": "review",
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "established": {
     "fr": [
      "Le carnet de Robert Toner commence, à la date du 4 avril 1943 : « got lost returning, out of gas, jumped, landed in the desert at 2:00 in morning » (traduit : « Perdus au retour, plus d'essence, on a sauté »)",
@@ -225,7 +277,7 @@
   },
   "enfants-caches-saisonniers": {
    "status": "review",
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "established": {
     "fr": [
      "« Enfant, j'ai été pratiquement enfermé pendant deux ans et demi. », phrase de Luigi Fragale",
@@ -357,7 +409,7 @@
   },
   "lal-bihari-mort-vivant": {
    "status": "review",
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "established": {
     "fr": [
      "« The price of my death was Rs 300 » (traduit : « Le prix de ma mort, c'était trois cents roupies »), phrase de Lal Bihari",
@@ -482,6 +534,268 @@
      "title": "Open Magazine (500 roupies pour être inculpé dans une affaire d'émeute, argent rendu quand le policier apprend le motif)"
     }
    ]
+  },
+  "roland-garros-aviateur": {
+   "status": "review",
+   "updated": "2026-11-29",
+   "established": {
+    "fr": [
+     "Roland Garros est né le 6 octobre 1888 à Saint-Denis de La Réunion",
+     "Le 23 septembre 1913, il est le premier à traverser la Méditerranée en avion",
+     "Au début de 1915, il fait tirer sa mitrailleuse à travers l'hélice (plaques d'acier sur les pales) et remporte ses premières victoires en avril 1915",
+     "Le 18 avril 1915, son avion est touché et il doit se poser derrière les lignes allemandes, au nord de Courtrai ; il est fait prisonnier",
+     "Il reste prisonnier environ trois ans",
+     "En captivité, dans sa cellule (Küstrin), il écrit ses Mémoires sur ses années de vol",
+     "Sa vue se dégrade pendant la captivité",
+     "En février 1918, il s'évade avec le lieutenant Anselme Marchal, tous deux déguisés en officiers allemands",
+     "Ils sortent du camp par la grande porte et les sentinelles les saluent",
+     "Citation : « Des uniformes d'officiers boches avaient été faits par nous avec du drap horizon français »",
+     "Ils gagnent la Hollande neutre, puis rentrent à Paris (arrivée gare du Nord le 3 mars 1918)",
+     "On lui propose un poste à l'abri (conseiller, poste technique ou instructeur) ; il refuse et demande à retourner au combat",
+     "Ses amis s'inquiètent de son état de santé ; il se porte volontaire pour l'offensive de Vouziers",
+     "Le 5 octobre 1918, la veille de ses 30 ans, son avion est abattu au-dessus des Ardennes, près de Vouziers",
+     "En 1928, dix ans après sa mort, le nouveau stade de tennis de Paris reçoit son nom",
+     "Il n'était pas joueur de tennis",
+     "L'armistice est signé le 11 novembre 1918, cinq semaines après sa mort"
+    ],
+    "en": [
+     "Roland Garros est né le 6 octobre 1888 à Saint-Denis de La Réunion",
+     "Le 23 septembre 1913, il est le premier à traverser la Méditerranée en avion",
+     "Au début de 1915, il fait tirer sa mitrailleuse à travers l'hélice (plaques d'acier sur les pales) et remporte ses premières victoires en avril 1915",
+     "Le 18 avril 1915, son avion est touché et il doit se poser derrière les lignes allemandes, au nord de Courtrai ; il est fait prisonnier",
+     "Il reste prisonnier environ trois ans",
+     "En captivité, dans sa cellule (Küstrin), il écrit ses Mémoires sur ses années de vol",
+     "Sa vue se dégrade pendant la captivité",
+     "En février 1918, il s'évade avec le lieutenant Anselme Marchal, tous deux déguisés en officiers allemands",
+     "Ils sortent du camp par la grande porte et les sentinelles les saluent",
+     "Citation : « Des uniformes d'officiers boches avaient été faits par nous avec du drap horizon français »",
+     "Ils gagnent la Hollande neutre, puis rentrent à Paris (arrivée gare du Nord le 3 mars 1918)",
+     "On lui propose un poste à l'abri (conseiller, poste technique ou instructeur) ; il refuse et demande à retourner au combat",
+     "Ses amis s'inquiètent de son état de santé ; il se porte volontaire pour l'offensive de Vouziers",
+     "Le 5 octobre 1918, la veille de ses 30 ans, son avion est abattu au-dessus des Ardennes, près de Vouziers",
+     "En 1928, dix ans après sa mort, le nouveau stade de tennis de Paris reçoit son nom",
+     "Il n'était pas joueur de tennis",
+     "L'armistice est signé le 11 novembre 1918, cinq semaines après sa mort"
+    ]
+   },
+   "reading": {
+    "fr": "Sur le court central est inscrite la phrase « La victoire appartient au plus opiniâtre », attribuée à Roland Garros",
+    "en": "Sur le court central est inscrite la phrase « La victoire appartient au plus opiniâtre », attribuée à Roland Garros"
+   },
+   "references": [
+    {
+     "kind": "article",
+     "title": "BnF, notice de personne cb119042200"
+    },
+    {
+     "kind": "article",
+     "title": "Mémoire des hommes (SGA), fiche Garros"
+    },
+    {
+     "kind": "article",
+     "title": "1914-1918-online (E. Mahieu)"
+    },
+    {
+     "kind": "article",
+     "title": "Universalis, Roland Garros (« première traversée aérienne de la mer Méditerranée en 1913 »)"
+    },
+    {
+     "kind": "primaire",
+     "title": "Département de La Réunion, archives (23/09/1913, 760 km en 7 h 53)"
+    },
+    {
+     "kind": "article",
+     "title": "Leboucan, E. Boulogne"
+    },
+    {
+     "kind": "article",
+     "title": "Mémoire des hommes (trois victoires homologuées en avril 1915)"
+    },
+    {
+     "kind": "article",
+     "title": "IRSEM, « 18 avril 1915, Roland Garros est capturé »"
+    },
+    {
+     "kind": "article",
+     "title": "BnF, notice (« inventeur du tir de mitrailleuse à travers l'hélice »)"
+    },
+    {
+     "kind": "primaire",
+     "title": "Département de La Réunion (lettre du 6 avril 1915)"
+    },
+    {
+     "kind": "article",
+     "title": "IRSEM, 18 avril 1915"
+    },
+    {
+     "kind": "article",
+     "title": "Universalis"
+    },
+    {
+     "kind": "article",
+     "title": "Mémoire des hommes (« touché par la DCA allemande », « contraint de se poser »)"
+    },
+    {
+     "kind": "article",
+     "title": "Mémoire des hommes (« il faut attendre trois ans »)"
+    },
+    {
+     "kind": "article",
+     "title": "Chemins de mémoire (SHD, M.-C. Villatoux)"
+    },
+    {
+     "kind": "institution",
+     "title": "Bibliothèques numériques de la Défense, « Mémoires de Roland Garros 1908-1914 » (écrit en captivité de 1915 à 1918 dans sa cellule à Küstrin)"
+    },
+    {
+     "kind": "article",
+     "title": "Chemins de mémoire (il rédige ses mémoires en prison)"
+    },
+    {
+     "kind": "article",
+     "title": "éditions Phébus 2016 et Libretto 2026"
+    },
+    {
+     "kind": "article",
+     "title": "Universalis (« en dépit de graves troubles de la vision »)"
+    },
+    {
+     "kind": "article",
+     "title": "Chemins de mémoire (« sa vue déficiente l'inquiète »)"
+    }
+   ]
+  },
+  "addi-ba-tirailleur": {
+   "status": "review",
+   "updated": "2026-11-29",
+   "established": {
+    "fr": [
+     "Les nazis l'ont torturé pour avoir des noms ; il n'en a donné aucun (torturé, il ne parle pas)",
+     "Juin 1940 : l'Allemagne envahit la France et l'armée française s'effondre",
+     "Des milliers de soldats venus des colonies d'Afrique (tirailleurs sénégalais) se battent dans l'armée française ; beaucoup sont faits prisonniers",
+     "Des centaines sont abattus après s'être rendus, parce qu'ils sont noirs",
+     "Addi Bâ s'échappe après avoir été fait prisonnier",
+     "Il est guinéen, engagé volontaire dans l'armée française",
+     "Avec d'autres évadés, il se cache dans les bois",
+     "Un village des Vosges l'accueille : Tollaincourt",
+     "Le maire lui fait des papiers ; officiellement il devient ouvrier agricole",
+     "Il vit au milieu des habitants",
+     "Il aide à créer le premier maquis des Vosges, dans la forêt (camp de la Délivrance)",
+     "Des jeunes Français qui refusent d'aller travailler en Allemagne viennent s'y réfugier",
+     "Les nazis lui donnent un surnom : le terroriste noir",
+     "Le maquis est découvert et attaqué ; Addi Bâ est arrêté",
+     "Le 18 décembre 1943, il est fusillé à Épinal avec le chef du maquis (Marcel Arburger)",
+     "Pendant soixante ans, la France l'oublie ; en 2003, elle lui donne la médaille de la Résistance",
+     "Aujourd'hui, à Tollaincourt, une rue porte son nom",
+     "Le village se souvient : ses habitants se battent pour qu'on le reconnaisse"
+    ],
+    "en": [
+     "Les nazis l'ont torturé pour avoir des noms ; il n'en a donné aucun (torturé, il ne parle pas)",
+     "Juin 1940 : l'Allemagne envahit la France et l'armée française s'effondre",
+     "Des milliers de soldats venus des colonies d'Afrique (tirailleurs sénégalais) se battent dans l'armée française ; beaucoup sont faits prisonniers",
+     "Des centaines sont abattus après s'être rendus, parce qu'ils sont noirs",
+     "Addi Bâ s'échappe après avoir été fait prisonnier",
+     "Il est guinéen, engagé volontaire dans l'armée française",
+     "Avec d'autres évadés, il se cache dans les bois",
+     "Un village des Vosges l'accueille : Tollaincourt",
+     "Le maire lui fait des papiers ; officiellement il devient ouvrier agricole",
+     "Il vit au milieu des habitants",
+     "Il aide à créer le premier maquis des Vosges, dans la forêt (camp de la Délivrance)",
+     "Des jeunes Français qui refusent d'aller travailler en Allemagne viennent s'y réfugier",
+     "Les nazis lui donnent un surnom : le terroriste noir",
+     "Le maquis est découvert et attaqué ; Addi Bâ est arrêté",
+     "Le 18 décembre 1943, il est fusillé à Épinal avec le chef du maquis (Marcel Arburger)",
+     "Pendant soixante ans, la France l'oublie ; en 2003, elle lui donne la médaille de la Résistance",
+     "Aujourd'hui, à Tollaincourt, une rue porte son nom",
+     "Le village se souvient : ses habitants se battent pour qu'on le reconnaisse"
+    ]
+   },
+   "reading": {
+    "fr": "Ceux qu'il protégeait par son silence : les jeunes du maquis et le village qui l'avait caché",
+    "en": "Ceux qu'il protégeait par son silence : les jeunes du maquis et le village qui l'avait caché"
+   },
+   "references": [
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia, Addi Bâ (« Torturé, il ne parle pas »)"
+    },
+    {
+     "kind": "article",
+     "title": "Liberation Route Europe, Addi Bâ Mamadou (torturé)"
+    },
+    {
+     "kind": "article",
+     "title": "É. Guillermond, Addi Bâ, résistant des Vosges, Duboiris, 2013"
+    },
+    {
+     "kind": "article",
+     "title": "Déduction : il connaissait le maire (papiers) et les membres du maquis (Liberation Route Europe"
+    },
+    {
+     "kind": "article",
+     "title": "dossier e-lyco)"
+    },
+    {
+     "kind": "article",
+     "title": "Connaissance générale (campagne de France, mai-juin 1940)"
+    },
+    {
+     "kind": "primaire",
+     "title": "Liberation Route Europe (bataillon arrêté le 18 juin 1940)"
+    },
+    {
+     "kind": "article",
+     "title": "R. Scheck, French Colonial Soldiers in German Captivity, Cambridge UP (introduction : 40 000 prisonniers de l'empire transférés en juin-juillet 1940)"
+    },
+    {
+     "kind": "article",
+     "title": "HistoryNet, « Senegalese Tirailleurs » (environ 40 000 déployés en Europe de l'Ouest)"
+    },
+    {
+     "kind": "article",
+     "title": "R. Scheck, Une saison noire. Les massacres de tirailleurs sénégalais, mai-juin 1940, Tallandier, 2007 (Hitler's African Victims, 2006)"
+    },
+    {
+     "kind": "article",
+     "title": "HistoryNet (« jusqu'à 3 000 tués après leur reddition »)"
+    },
+    {
+     "kind": "article",
+     "title": "massacres de Chasselay et du bois d'Eraine"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (« Fait prisonnier, il parvient à s'échapper »)"
+    },
+    {
+     "kind": "article",
+     "title": "Liberation Route Europe"
+    },
+    {
+     "kind": "article",
+     "title": "dossier e-lyco (fuite du camp de Neufchâteau)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (« Il s'engage dans l'armée française en 1939 »)"
+    },
+    {
+     "kind": "article",
+     "title": "Dossier e-lyco (engagé le 13 novembre 1939, 12e RTS)"
+    },
+    {
+     "kind": "article",
+     "title": "Liberation Route Europe (volontaire)"
+    },
+    {
+     "kind": "article",
+     "title": "Dossier e-lyco (« les hommes se cachent dans les bois de Saint-Ouen-lès-Parey »)"
+    },
+    {
+     "kind": "article",
+     "title": "Liberation Route Europe (évadé avec des camarades)"
+    }
+   ]
   }
  },
  "images": {
@@ -547,6 +861,50 @@
    },
    "source": "production",
    "provenance": "Extrait des productions VIRALL Époques (lal-bihari-mort-vivant)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_roland_garros_aviateur_1": {
+   "alt": {
+    "fr": "Reconstitution de la production « Vous dites son nom chaque printemps sans le savoir »",
+    "en": "Reconstruction from the production \"Vous dites son nom chaque printemps sans le savoir\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (roland-garros-aviateur)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_roland_garros_aviateur_2": {
+   "alt": {
+    "fr": "Reconstitution de la production « Vous dites son nom chaque printemps sans le savoir »",
+    "en": "Reconstruction from the production \"Vous dites son nom chaque printemps sans le savoir\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (roland-garros-aviateur)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_addi_ba_tirailleur_1": {
+   "alt": {
+    "fr": "Reconstitution de la production « Torturé par les nazis, il n'a donné aucun nom »",
+    "en": "Reconstruction from the production \"Torturé par les nazis, il n'a donné aucun nom\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (addi-ba-tirailleur)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_addi_ba_tirailleur_2": {
+   "alt": {
+    "fr": "Reconstitution de la production « Torturé par les nazis, il n'a donné aucun nom »",
+    "en": "Reconstruction from the production \"Torturé par les nazis, il n'a donné aucun nom\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (addi-ba-tirailleur)",
    "licence": "Propriété de VIRALL",
    "ai": true,
    "reconstitution": true
