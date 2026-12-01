@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-29T03:07:01.577Z",
+ "genere_le": "2026-12-01T03:07:01.476Z",
  "productions": [
   {
    "slug": "lady-be-good-1943",
@@ -130,12 +130,38 @@
    "publishedAt": null,
    "image": "auto_addi_ba_tirailleur_1",
    "links": []
+  },
+  {
+   "slug": "victor-basch-1944",
+   "brand": "epoques",
+   "title": {
+    "fr": "« Trop vieux » pour la Gestapo, pas pour la Milice",
+    "en": "« Trop vieux » pour la Gestapo, pas pour la Milice"
+   },
+   "summary": {
+    "fr": "« Nous décidâmes de l'exécuter. » Il avait quatre-vingts ans. Ces mots sont ceux du chef de la Milice de Lyon. Victor Basch, défenseur de Dreyfus et président de la Ligue des droits de l'homme, refusait de se cacher. Le 10 janvier 1944, des miliciens l'emmènent avec sa femme Hélène. Ils sont abattus près de Neyron, dans l'Ain.",
+    "en": "« Nous décidâmes de l'exécuter. » Il avait quatre-vingts ans. Ces mots sont ceux du chef de la Milice de Lyon. Victor Basch, défenseur de Dreyfus et président de la Ligue des droits de l'homme, refusait de se cacher. Le 10 janvier 1944, des miliciens l'emmènent avec sa femme Hélène. Ils sont abattus près de Neyron, dans l'Ain."
+   },
+   "period": {
+    "fr": "1944",
+    "en": "1944"
+   },
+   "category": {
+    "fr": "Histoire",
+    "en": "History"
+   },
+   "format": "vertical",
+   "durationSec": 86,
+   "status": "soon",
+   "publishedAt": null,
+   "image": "auto_victor_basch_1944_1",
+   "links": []
   }
  ],
  "sources": {
   "lady-be-good-1943": {
    "status": "review",
-   "updated": "2026-11-29",
+   "updated": "2026-12-01",
    "established": {
     "fr": [
      "Le carnet de Robert Toner commence, à la date du 4 avril 1943 : « got lost returning, out of gas, jumped, landed in the desert at 2:00 in morning » (traduit : « Perdus au retour, plus d'essence, on a sauté »)",
@@ -277,7 +303,7 @@
   },
   "enfants-caches-saisonniers": {
    "status": "review",
-   "updated": "2026-11-29",
+   "updated": "2026-12-01",
    "established": {
     "fr": [
      "« Enfant, j'ai été pratiquement enfermé pendant deux ans et demi. », phrase de Luigi Fragale",
@@ -409,7 +435,7 @@
   },
   "lal-bihari-mort-vivant": {
    "status": "review",
-   "updated": "2026-11-29",
+   "updated": "2026-12-01",
    "established": {
     "fr": [
      "« The price of my death was Rs 300 » (traduit : « Le prix de ma mort, c'était trois cents roupies »), phrase de Lal Bihari",
@@ -537,7 +563,7 @@
   },
   "roland-garros-aviateur": {
    "status": "review",
-   "updated": "2026-11-29",
+   "updated": "2026-12-01",
    "established": {
     "fr": [
      "Roland Garros est né le 6 octobre 1888 à Saint-Denis de La Réunion",
@@ -667,7 +693,7 @@
   },
   "addi-ba-tirailleur": {
    "status": "review",
-   "updated": "2026-11-29",
+   "updated": "2026-12-01",
    "established": {
     "fr": [
      "Les nazis l'ont torturé pour avoir des noms ; il n'en a donné aucun (torturé, il ne parle pas)",
@@ -796,6 +822,144 @@
      "title": "Liberation Route Europe (évadé avec des camarades)"
     }
    ]
+  },
+  "victor-basch-1944": {
+   "status": "review",
+   "updated": "2026-12-01",
+   "established": {
+    "fr": [
+     "Victor Basch avait quatre-vingts ans le 10 janvier 1944 (né le 18 août 1863 à Budapest)",
+     "Hélène Basch (née Ilona Fürth) avait aussi quatre-vingts ans environ (née en 1862 ou 1863)",
+     "Ce sont des Français (miliciens) qui ont tué le couple",
+     "Les Basch vivaient à Lyon (Caluire) depuis juillet 1940",
+     "Victor Basch était juif et refusait de se cacher",
+     "La Milice : des Français armés au service de l'occupant, qui traquent juifs et résistants",
+     "En 1899, à Rennes, il défend chaque jour Dreyfus au second procès",
+     "Citation : « Jusqu'à la fin de mes jours je resterai l'amant éperdu de la justice »",
+     "En 1926, il devient président de la Ligue des droits de l'homme",
+     "Le 14 juillet 1935, il ouvre le grand rassemblement qui annonce le Front populaire",
+     "L'extrême droite le prend en haine",
+     "Le 10 janvier 1944 au soir, des miliciens accompagnés d'hommes de la Gestapo entourent la maison et emmènent le couple en voiture",
+     "À quelques kilomètres, près de Neyron (Ain), ils sont abattus",
+     "L'année suivante, le chef de la Milice de Lyon avoue le meurtre",
+     "Hélène est morte à ses côtés",
+     "Aujourd'hui, à Paris, une place porte leurs deux noms",
+     "Citation d'ouverture (v3) : « Nous décidâmes de l'exécuter » (Joseph Lécussan)"
+    ],
+    "en": [
+     "Victor Basch avait quatre-vingts ans le 10 janvier 1944 (né le 18 août 1863 à Budapest)",
+     "Hélène Basch (née Ilona Fürth) avait aussi quatre-vingts ans environ (née en 1862 ou 1863)",
+     "Ce sont des Français (miliciens) qui ont tué le couple",
+     "Les Basch vivaient à Lyon (Caluire) depuis juillet 1940",
+     "Victor Basch était juif et refusait de se cacher",
+     "La Milice : des Français armés au service de l'occupant, qui traquent juifs et résistants",
+     "En 1899, à Rennes, il défend chaque jour Dreyfus au second procès",
+     "Citation : « Jusqu'à la fin de mes jours je resterai l'amant éperdu de la justice »",
+     "En 1926, il devient président de la Ligue des droits de l'homme",
+     "Le 14 juillet 1935, il ouvre le grand rassemblement qui annonce le Front populaire",
+     "L'extrême droite le prend en haine",
+     "Le 10 janvier 1944 au soir, des miliciens accompagnés d'hommes de la Gestapo entourent la maison et emmènent le couple en voiture",
+     "À quelques kilomètres, près de Neyron (Ain), ils sont abattus",
+     "L'année suivante, le chef de la Milice de Lyon avoue le meurtre",
+     "Hélène est morte à ses côtés",
+     "Aujourd'hui, à Paris, une place porte leurs deux noms",
+     "Citation d'ouverture (v3) : « Nous décidâmes de l'exécuter » (Joseph Lécussan)"
+    ]
+   },
+   "debated": {
+    "fr": [
+     "La Gestapo (lieutenant Moritz) jugeait Victor Basch trop vieux pour être arrêté ; les miliciens ont décidé de l'exécuter"
+    ],
+    "en": [
+     "La Gestapo (lieutenant Moritz) jugeait Victor Basch trop vieux pour être arrêté ; les miliciens ont décidé de l'exécuter"
+    ]
+   },
+   "reading": {
+    "fr": "Sans doute ces miliciens voulaient-ils sa mort parce qu'il était juif et qu'il avait défendu les droits de chacun",
+    "en": "Sans doute ces miliciens voulaient-ils sa mort parce qu'il était juif et qu'il avait défendu les droits de chacun"
+   },
+   "references": [
+    {
+     "kind": "article",
+     "title": "F. Basch, « Victor Basch, le pourfendeur de Bastilles », Hommes & Libertés n° 183, LDH, 2018 (naissance 18/08/1863)"
+    },
+    {
+     "kind": "article",
+     "title": "Dictionnaire de l'affaire Dreyfus, notice Victor Basch"
+    },
+    {
+     "kind": "institution",
+     "title": "Musée de la Résistance en ligne (77 ans en 1940)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia FR, « Hélène Basch » (née Ilona Fürth, 80 ans"
+    },
+    {
+     "kind": "article",
+     "title": "date notée par les gendarmes : 29 mars 1863)"
+    },
+    {
+     "kind": "article",
+     "title": "Mémoires de guerre, « Basch Hélène » (1862 ou 1863)"
+    },
+    {
+     "kind": "article",
+     "title": "WEMov (née en 1863)"
+    },
+    {
+     "kind": "article",
+     "title": "JTA, 30/09/1945 : Joseph Lécussan, chef de la Milice de Lyon, avoue le meurtre"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia FR, « Hélène Basch » (tirs de Lécussan et d'Henri Gonnet selon leurs déclarations)"
+    },
+    {
+     "kind": "article",
+     "title": "Dictionnaire de l'affaire Dreyfus (commando dirigé par Lécussan et Gonnet)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia FR, « Hélène Basch » : déclaration de Lécussan (« nous décidâmes de l'exécuter »)"
+    },
+    {
+     "kind": "article",
+     "title": "Mémoires de guerre (lieutenant Moritz de la Gestapo présent)"
+    },
+    {
+     "kind": "article",
+     "title": "Dictionnaire de l'affaire Dreyfus (« s'installèrent à Lyon en juillet 1940 »)"
+    },
+    {
+     "kind": "article",
+     "title": "LDH H&L 183"
+    },
+    {
+     "kind": "institution",
+     "title": "Musée de la Résistance en ligne (domicile en 1940 : Caluire)"
+    },
+    {
+     "kind": "article",
+     "title": "Dictionnaire de l'affaire Dreyfus (« qui refusait de se cacher »"
+    },
+    {
+     "kind": "institution",
+     "title": "« Humaniste, internationaliste, juif »)"
+    },
+    {
+     "kind": "article",
+     "title": "LDH H&L 183 (« vit sans se cacher »)"
+    },
+    {
+     "kind": "article",
+     "title": "Connaissance générale (Milice française, créée en janvier 1943, supplétive de l'occupant)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia FR, « Milice française »"
+    }
+   ]
   }
  },
  "images": {
@@ -905,6 +1069,28 @@
    },
    "source": "production",
    "provenance": "Extrait des productions VIRALL Époques (addi-ba-tirailleur)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_victor_basch_1944_1": {
+   "alt": {
+    "fr": "Reconstitution de la production « « Trop vieux » pour la Gestapo, pas pour la Milice »",
+    "en": "Reconstruction from the production \"« Trop vieux » pour la Gestapo, pas pour la Milice\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (victor-basch-1944)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_victor_basch_1944_2": {
+   "alt": {
+    "fr": "Reconstitution de la production « « Trop vieux » pour la Gestapo, pas pour la Milice »",
+    "en": "Reconstruction from the production \"« Trop vieux » pour la Gestapo, pas pour la Milice\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (victor-basch-1944)",
    "licence": "Propriété de VIRALL",
    "ai": true,
    "reconstitution": true
