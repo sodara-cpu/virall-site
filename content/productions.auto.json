@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T03:07:01.461Z",
+ "genere_le": "2026-12-03T03:07:01.436Z",
  "productions": [
   {
    "slug": "lady-be-good-1943",
@@ -156,12 +156,38 @@
    "publishedAt": null,
    "image": "auto_victor_basch_1944_1",
    "links": []
+  },
+  {
+   "slug": "surcouf-1942",
+   "brand": "epoques",
+   "title": {
+    "fr": "Où a disparu le plus grand sous-marin du monde ?",
+    "en": "Où a disparu le plus grand sous-marin du monde ?"
+   },
+   "summary": {
+    "fr": "Février 1942. Le Surcouf, plus grand sous-marin du monde à son époque, combat avec les Forces navales françaises libres. Le 12 février, il quitte les Bermudes pour Tahiti par le canal de Panama. On l'attend à Colón le 19 au matin. Il n'arrivera jamais. Dans la nuit du 18, le cargo américain Thompson Lykes dit avoir heurté un objet à fleur d'eau au nord de Panama : c'est la version la plus courante. Mais les dégâts du cargo sont faibles, et certains historiens penchent pour une méprise d'avions américains le lendemain matin. L'épave n'a jamais été retrouvée. Cent trente marins ont disparu avec le Surcouf.",
+    "en": "Février 1942. Le Surcouf, plus grand sous-marin du monde à son époque, combat avec les Forces navales françaises libres. Le 12 février, il quitte les Bermudes pour Tahiti par le canal de Panama. On l'attend à Colón le 19 au matin. Il n'arrivera jamais. Dans la nuit du 18, le cargo américain Thompson Lykes dit avoir heurté un objet à fleur d'eau au nord de Panama : c'est la version la plus courante. Mais les dégâts du cargo sont faibles, et certains historiens penchent pour une méprise d'avions américains le lendemain matin. L'épave n'a jamais été retrouvée. Cent trente marins ont disparu avec le Surcouf."
+   },
+   "period": {
+    "fr": "1942",
+    "en": "1942"
+   },
+   "category": {
+    "fr": "Histoire",
+    "en": "History"
+   },
+   "format": "vertical",
+   "durationSec": 86,
+   "status": "soon",
+   "publishedAt": null,
+   "image": "auto_surcouf_1942_1",
+   "links": []
   }
  ],
  "sources": {
   "lady-be-good-1943": {
    "status": "review",
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "established": {
     "fr": [
      "Le carnet de Robert Toner commence, à la date du 4 avril 1943 : « got lost returning, out of gas, jumped, landed in the desert at 2:00 in morning » (traduit : « Perdus au retour, plus d'essence, on a sauté »)",
@@ -303,7 +329,7 @@
   },
   "enfants-caches-saisonniers": {
    "status": "review",
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "established": {
     "fr": [
      "« Enfant, j'ai été pratiquement enfermé pendant deux ans et demi. », phrase de Luigi Fragale",
@@ -435,7 +461,7 @@
   },
   "lal-bihari-mort-vivant": {
    "status": "review",
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "established": {
     "fr": [
      "« The price of my death was Rs 300 » (traduit : « Le prix de ma mort, c'était trois cents roupies »), phrase de Lal Bihari",
@@ -563,7 +589,7 @@
   },
   "roland-garros-aviateur": {
    "status": "review",
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "established": {
     "fr": [
      "Roland Garros est né le 6 octobre 1888 à Saint-Denis de La Réunion",
@@ -693,7 +719,7 @@
   },
   "addi-ba-tirailleur": {
    "status": "review",
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "established": {
     "fr": [
      "Les nazis l'ont torturé pour avoir des noms ; il n'en a donné aucun (torturé, il ne parle pas)",
@@ -825,7 +851,7 @@
   },
   "victor-basch-1944": {
    "status": "review",
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "established": {
     "fr": [
      "Victor Basch avait quatre-vingts ans le 10 janvier 1944 (né le 18 août 1863 à Budapest)",
@@ -960,6 +986,134 @@
      "title": "Wikipédia FR, « Milice française »"
     }
    ]
+  },
+  "surcouf-1942": {
+   "status": "review",
+   "updated": "2026-12-03",
+   "established": {
+    "fr": [
+     "Le Surcouf est le plus grand sous-marin du monde à son époque",
+     "Cent trente marins à bord, aucun survivant",
+     "En 1942, la France est en partie occupée ; le Surcouf combat avec les Forces navales françaises libres",
+     "Longueur d'environ 110 mètres",
+     "Deux canons de 203 mm (calibre de croiseur) dans une tourelle étanche ; un hydravion biplace dans un hangar étanche",
+     "Le 12 février 1942, il quitte les Bermudes pour Tahiti par le canal de Panama ; attendu à Colón le 19 au matin",
+     "Dans la nuit du 18 février 1942, vers 22 h 30, le cargo américain Thompson Lykes heurte un objet à fleur d'eau au nord de Panama",
+     "Les dégâts du cargo sont faibles : étrave enfoncée sous la ligne de flottaison",
+     "Déplacement d'environ 3 300 tonnes en surface",
+     "Le 19 février au matin, des bombardiers américains reçoivent l'ordre d'attaquer dans la zone",
+     "Les enquêtes américaines n'ont jamais été transmises à la France",
+     "La cause de la perte reste inconnue"
+    ],
+    "en": [
+     "Le Surcouf est le plus grand sous-marin du monde à son époque",
+     "Cent trente marins à bord, aucun survivant",
+     "En 1942, la France est en partie occupée ; le Surcouf combat avec les Forces navales françaises libres",
+     "Longueur d'environ 110 mètres",
+     "Deux canons de 203 mm (calibre de croiseur) dans une tourelle étanche ; un hydravion biplace dans un hangar étanche",
+     "Le 12 février 1942, il quitte les Bermudes pour Tahiti par le canal de Panama ; attendu à Colón le 19 au matin",
+     "Dans la nuit du 18 février 1942, vers 22 h 30, le cargo américain Thompson Lykes heurte un objet à fleur d'eau au nord de Panama",
+     "Les dégâts du cargo sont faibles : étrave enfoncée sous la ligne de flottaison",
+     "Déplacement d'environ 3 300 tonnes en surface",
+     "Le 19 février au matin, des bombardiers américains reçoivent l'ordre d'attaquer dans la zone",
+     "Les enquêtes américaines n'ont jamais été transmises à la France",
+     "La cause de la perte reste inconnue"
+    ]
+   },
+   "debated": {
+    "fr": [
+     "La collision est la version la plus courante (version officielle)",
+     "Certains historiens pensent à une méprise d'un avion américain",
+     "L'épave n'a jamais été retrouvée ; elle reposerait vers 3 000 m de fond, au nord-est de Colón"
+    ],
+    "en": [
+     "La collision est la version la plus courante (version officielle)",
+     "Certains historiens pensent à une méprise d'un avion américain",
+     "L'épave n'a jamais été retrouvée ; elle reposerait vers 3 000 m de fond, au nord-est de Colón"
+    ]
+   },
+   "references": [
+    {
+     "kind": "article",
+     "title": "theatrum-belli, « In memoriam équipage du sous-marin Surcouf » (« le plus grand sous-marin de son époque »)"
+    },
+    {
+     "kind": "article",
+     "title": "AGASM, contre-amiral J. Marion, « Un mystère nommé Surcouf » (2019)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (EN), « French submarine Surcouf »"
+    },
+    {
+     "kind": "article",
+     "title": "theatrum-belli (« 130 morts », « aucun survivant »)"
+    },
+    {
+     "kind": "article",
+     "title": "MaritimeQuest (« 130 men lost, no survivors »)"
+    },
+    {
+     "kind": "article",
+     "title": "War History Online"
+    },
+    {
+     "kind": "article",
+     "title": "theatrum-belli (missions 1941-1942 avec la France libre, Saint-Pierre-et-Miquelon)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (EN) (« served in both the French Navy and the Free French Naval Forces »)"
+    },
+    {
+     "kind": "article",
+     "title": "Presse 2026 (110 m)"
+    },
+    {
+     "kind": "article",
+     "title": "theatrum-belli (tourelle de 185 t, deux canons de 203 mm, hydravion dans un cylindre étanche)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (EN)"
+    },
+    {
+     "kind": "article",
+     "title": "ClickPetróleo (2026)"
+    },
+    {
+     "kind": "article",
+     "title": "AGASM, Marion (avis de l'US Navy : départ le 12/02 à 18 h Z"
+    },
+    {
+     "kind": "article",
+     "title": "arrivée prévue à Colón le 19/02 à 13 h Z)"
+    },
+    {
+     "kind": "article",
+     "title": "theatrum-belli (départ le 12 février pour Tahiti par Panama"
+    },
+    {
+     "kind": "article",
+     "title": "attendu à Cristóbal le 19)"
+    },
+    {
+     "kind": "article",
+     "title": "War History Online (« hitting and running down a partially submerged object »)"
+    },
+    {
+     "kind": "article",
+     "title": "Silverhawk (perte à 22 h 30 le 18 février)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (EN) (collision possible avec le Thompson Lykes, non établie de façon certaine)"
+    },
+    {
+     "kind": "article",
+     "title": "MaritimeQuest"
+    }
+   ]
   }
  },
  "images": {
@@ -1091,6 +1245,28 @@
    },
    "source": "production",
    "provenance": "Extrait des productions VIRALL Époques (victor-basch-1944)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_surcouf_1942_1": {
+   "alt": {
+    "fr": "Reconstitution de la production « Où a disparu le plus grand sous-marin du monde ? »",
+    "en": "Reconstruction from the production \"Où a disparu le plus grand sous-marin du monde ?\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (surcouf-1942)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_surcouf_1942_2": {
+   "alt": {
+    "fr": "Reconstitution de la production « Où a disparu le plus grand sous-marin du monde ? »",
+    "en": "Reconstruction from the production \"Où a disparu le plus grand sous-marin du monde ?\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (surcouf-1942)",
    "licence": "Propriété de VIRALL",
    "ai": true,
    "reconstitution": true
