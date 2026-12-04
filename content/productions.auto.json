@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T03:07:01.436Z",
+ "genere_le": "2026-12-04T03:07:01.370Z",
  "productions": [
   {
    "slug": "lady-be-good-1943",
@@ -182,12 +182,38 @@
    "publishedAt": null,
    "image": "auto_surcouf_1942_1",
    "links": []
+  },
+  {
+   "slug": "guillaumet-andes-1930",
+   "brand": "epoques",
+   "title": {
+    "fr": "Seul dans les Andes, il a marché cinq jours",
+    "en": "Seul dans les Andes, il a marché cinq jours"
+   },
+   "summary": {
+    "fr": "13 juin 1930. Henri Guillaumet a 28 ans. Pilote de l'Aéropostale, il porte le courrier du Chili à l'Argentine par-dessus les Andes, dans un Potez 25 au cockpit ouvert, sans radio. C'est sa 92e traversée ; la veille, la tempête l'a fait renoncer. Pris dans une tempête de neige, il se pose près de la Laguna del Diamante et son avion capote. Il attend deux jours et deux nuits sous la carcasse, pendant que son ami Antoine de Saint-Exupéry le cherche en avion depuis Mendoza. Puis il marche cinq jours et quatre nuits dans la neige.",
+    "en": "13 juin 1930. Henri Guillaumet a 28 ans. Pilote de l'Aéropostale, il porte le courrier du Chili à l'Argentine par-dessus les Andes, dans un Potez 25 au cockpit ouvert, sans radio. C'est sa 92e traversée ; la veille, la tempête l'a fait renoncer. Pris dans une tempête de neige, il se pose près de la Laguna del Diamante et son avion capote. Il attend deux jours et deux nuits sous la carcasse, pendant que son ami Antoine de Saint-Exupéry le cherche en avion depuis Mendoza. Puis il marche cinq jours et quatre nuits dans la neige."
+   },
+   "period": {
+    "fr": "1930",
+    "en": "1930"
+   },
+   "category": {
+    "fr": "Histoire",
+    "en": "History"
+   },
+   "format": "vertical",
+   "durationSec": 133,
+   "status": "soon",
+   "publishedAt": null,
+   "image": "auto_guillaumet_andes_1930_1",
+   "links": []
   }
  ],
  "sources": {
   "lady-be-good-1943": {
    "status": "review",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "established": {
     "fr": [
      "Le carnet de Robert Toner commence, à la date du 4 avril 1943 : « got lost returning, out of gas, jumped, landed in the desert at 2:00 in morning » (traduit : « Perdus au retour, plus d'essence, on a sauté »)",
@@ -329,7 +355,7 @@
   },
   "enfants-caches-saisonniers": {
    "status": "review",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "established": {
     "fr": [
      "« Enfant, j'ai été pratiquement enfermé pendant deux ans et demi. », phrase de Luigi Fragale",
@@ -461,7 +487,7 @@
   },
   "lal-bihari-mort-vivant": {
    "status": "review",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "established": {
     "fr": [
      "« The price of my death was Rs 300 » (traduit : « Le prix de ma mort, c'était trois cents roupies »), phrase de Lal Bihari",
@@ -589,7 +615,7 @@
   },
   "roland-garros-aviateur": {
    "status": "review",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "established": {
     "fr": [
      "Roland Garros est né le 6 octobre 1888 à Saint-Denis de La Réunion",
@@ -719,7 +745,7 @@
   },
   "addi-ba-tirailleur": {
    "status": "review",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "established": {
     "fr": [
      "Les nazis l'ont torturé pour avoir des noms ; il n'en a donné aucun (torturé, il ne parle pas)",
@@ -851,7 +877,7 @@
   },
   "victor-basch-1944": {
    "status": "review",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "established": {
     "fr": [
      "Victor Basch avait quatre-vingts ans le 10 janvier 1944 (né le 18 août 1863 à Budapest)",
@@ -989,7 +1015,7 @@
   },
   "surcouf-1942": {
    "status": "review",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "established": {
     "fr": [
      "Le Surcouf est le plus grand sous-marin du monde à son époque",
@@ -1112,6 +1138,142 @@
     {
      "kind": "article",
      "title": "MaritimeQuest"
+    }
+   ]
+  },
+  "guillaumet-andes-1930": {
+   "status": "review",
+   "updated": "2026-12-04",
+   "established": {
+    "fr": [
+     "Le vendredi 13 juin 1930, Henri Guillaumet, pilote de l'Aéropostale, quitte Santiago du Chili avec le courrier pour traverser les Andes ; la veille, la tempête l'avait fait renoncer",
+     "C'est sa 92e traversée des Andes",
+     "Il vole sur un Potez 25 (immatriculé F-AJDZ)",
+     "Il porte le courrier par-dessus les Andes en plein hiver austral",
+     "Une tempête de neige le force à se poser dans la neige près de la Laguna del Diamante ; l'avion capote et se retrouve sur le dos",
+     "Il est seul, sans radio, à plus de 3 000 mètres",
+     "Pendant deux jours et deux nuits (48 heures), il attend sous l'avion, dans un abri creusé dans la neige, enveloppé de sacs postaux",
+     "Son ami Saint-Exupéry le cherche en avion au-dessus des montagnes, sans le trouver",
+     "Il marche cinq jours et quatre nuits dans la neige, presque sans dormir",
+     "Ses pieds gonflés l'obligent à fendre ses chaussures",
+     "Il glisse, tombe à plat ventre dans la neige et renonce d'abord à se relever",
+     "Le 19 juin 1930 au matin, au bord d'un torrent (arroyo Yaucha, San Carlos, Mendoza), un garçon de 14 ou 15 ans, Juan Gualberto García, qui vit avec sa mère dans un poste de bergers, voit un inconnu agiter un foulard en criant « Aviador ! » ; il le prend d'abord pour un fou",
+     "Avec sa mère, le garçon le ramène à leur cabane ; elle lui fait boire du lait de chèvre chaud",
+     "Saint-Exupéry vient le chercher en avion et le ramène à Mendoza",
+     "Guillaumet a le visage gonflé et brûlé par le froid ; une jambe gelée",
+     "Guillaumet a 28 ans en juin 1930 (né le 29 mai 1902 à Bouy, Marne)",
+     "L'Aéropostale porte le courrier de France jusqu'en Amérique du Sud ; Guillaumet assure la ligne des Andes entre le Chili et l'Argentine",
+     "Cockpit ouvert, sans radio",
+     "Saint-Exupéry, qui dirige alors l'Aeroposta Argentina, le cherche en avion depuis Mendoza",
+     "Il tombe dans un ravin, perd sa valise et boit l'eau des glaciers"
+    ],
+    "en": [
+     "Le vendredi 13 juin 1930, Henri Guillaumet, pilote de l'Aéropostale, quitte Santiago du Chili avec le courrier pour traverser les Andes ; la veille, la tempête l'avait fait renoncer",
+     "C'est sa 92e traversée des Andes",
+     "Il vole sur un Potez 25 (immatriculé F-AJDZ)",
+     "Il porte le courrier par-dessus les Andes en plein hiver austral",
+     "Une tempête de neige le force à se poser dans la neige près de la Laguna del Diamante ; l'avion capote et se retrouve sur le dos",
+     "Il est seul, sans radio, à plus de 3 000 mètres",
+     "Pendant deux jours et deux nuits (48 heures), il attend sous l'avion, dans un abri creusé dans la neige, enveloppé de sacs postaux",
+     "Son ami Saint-Exupéry le cherche en avion au-dessus des montagnes, sans le trouver",
+     "Il marche cinq jours et quatre nuits dans la neige, presque sans dormir",
+     "Ses pieds gonflés l'obligent à fendre ses chaussures",
+     "Il glisse, tombe à plat ventre dans la neige et renonce d'abord à se relever",
+     "Le 19 juin 1930 au matin, au bord d'un torrent (arroyo Yaucha, San Carlos, Mendoza), un garçon de 14 ou 15 ans, Juan Gualberto García, qui vit avec sa mère dans un poste de bergers, voit un inconnu agiter un foulard en criant « Aviador ! » ; il le prend d'abord pour un fou",
+     "Avec sa mère, le garçon le ramène à leur cabane ; elle lui fait boire du lait de chèvre chaud",
+     "Saint-Exupéry vient le chercher en avion et le ramène à Mendoza",
+     "Guillaumet a le visage gonflé et brûlé par le froid ; une jambe gelée",
+     "Guillaumet a 28 ans en juin 1930 (né le 29 mai 1902 à Bouy, Marne)",
+     "L'Aéropostale porte le courrier de France jusqu'en Amérique du Sud ; Guillaumet assure la ligne des Andes entre le Chili et l'Argentine",
+     "Cockpit ouvert, sans radio",
+     "Saint-Exupéry, qui dirige alors l'Aeroposta Argentina, le cherche en avion depuis Mendoza",
+     "Il tombe dans un ravin, perd sa valise et boit l'eau des glaciers"
+    ]
+   },
+   "reading": {
+    "fr": "Personne ne sait où il est ; on le croit mort Un des meilleurs pilotes de l'Aéropostale",
+    "en": "Personne ne sait où il est ; on le croit mort Un des meilleurs pilotes de l'Aéropostale"
+   },
+   "references": [
+    {
+     "kind": "article",
+     "title": "Fondation Latécoère, La Gazette des Pionniers, janvier 2026, « Le pilote des Andes » (départ le 12, demi-tour, reparti le vendredi 13 juin), d'après D. Daurat, « Dans le vent des hélices »"
+    },
+    {
+     "kind": "article",
+     "title": "Migflug, « Henri Guillaumet: The Aéropostale Pilot Who Walked Out of the Andes » (vendredi 13 juin 1930, 92e traversée)"
+    },
+    {
+     "kind": "article",
+     "title": "Air Journal, 20 juin (départ de Santiago le vendredi 13 juin 1930)"
+    },
+    {
+     "kind": "article",
+     "title": "Migflug"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (EN), « Henri Guillaumet »"
+    },
+    {
+     "kind": "article",
+     "title": "Fondation Latécoère, Gazette (Potez 25)"
+    },
+    {
+     "kind": "article",
+     "title": "Fondation Latécoère, Gazette (vol postal Santiago-Mendoza)"
+    },
+    {
+     "kind": "article",
+     "title": "Migflug (« during the southern winter »)"
+    },
+    {
+     "kind": "article",
+     "title": "MDZ (Los Cerrillos, Santiago, vers Buenos Aires avec le courrier)"
+    },
+    {
+     "kind": "article",
+     "title": "Migflug (tourne autour de la lagune jusqu'à la panne d'essence, se pose, l'avion se retourne)"
+    },
+    {
+     "kind": "article",
+     "title": "Air Journal (« capotage en tentant d'atterrir à Laguna Diamante, pendant une tempête de neige »)"
+    },
+    {
+     "kind": "article",
+     "title": "Fondation Latécoère, Gazette (atterrissage forcé, l'avion capote, hélice brisée)"
+    },
+    {
+     "kind": "article",
+     "title": "MDZ"
+    },
+    {
+     "kind": "article",
+     "title": "Fondation Latécoère, Gazette (seul à 3 900 m, sans radio)"
+    },
+    {
+     "kind": "article",
+     "title": "MDZ (à plus de 3 000 m)"
+    },
+    {
+     "kind": "article",
+     "title": "A. de Saint-Exupéry, « Terre des hommes » (1939), chapitre Guillaumet : « J'en fus réduit à me glisser sous la carlingue et à creuser un abri dans la neige. Je m'enveloppai là de sacs postaux et, quarante-huit heures durant, j'attendis. »"
+    },
+    {
+     "kind": "article",
+     "title": "Migflug (deux jours et deux nuits sous l'épave)"
+    },
+    {
+     "kind": "article",
+     "title": "Fondation Latécoère, Gazette (deux jours dans un abri creusé sous le fuselage)"
+    },
+    {
+     "kind": "article",
+     "title": "Terre des hommes (« cinq jours durant, nous fouillâmes, en avion, cet amoncellement de montagnes, mais sans rien découvrir »)"
+    },
+    {
+     "kind": "article",
+     "title": "Migflug (recherches depuis Mendoza)"
     }
    ]
   }
@@ -1267,6 +1429,28 @@
    },
    "source": "production",
    "provenance": "Extrait des productions VIRALL Époques (surcouf-1942)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_guillaumet_andes_1930_1": {
+   "alt": {
+    "fr": "Reconstitution de la production « Seul dans les Andes, il a marché cinq jours »",
+    "en": "Reconstruction from the production \"Seul dans les Andes, il a marché cinq jours\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (guillaumet-andes-1930)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_guillaumet_andes_1930_2": {
+   "alt": {
+    "fr": "Reconstitution de la production « Seul dans les Andes, il a marché cinq jours »",
+    "en": "Reconstruction from the production \"Seul dans les Andes, il a marché cinq jours\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (guillaumet-andes-1930)",
    "licence": "Propriété de VIRALL",
    "ai": true,
    "reconstitution": true
