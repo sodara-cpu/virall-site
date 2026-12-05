@@ -18,7 +18,7 @@ export type Production = {
   status: "soon" | "published";
   publishedAt: string | null;
   image: string; // clé du registre content/images.ts
-  links: { platform: "YouTube" | "TikTok" | "Instagram" | "Facebook"; url: string }[];
+  links: { platform: "YouTube" | "TikTok" | "Instagram" | "Facebook" | "Threads" | "X"; url: string }[];
   youtubeId?: string; // pour le lecteur intégré, après publication
   /** Année de l'événement central, pour la frise chronologique. */
   year?: number;
@@ -155,10 +155,23 @@ const manual: Production[] = [
 
 // Productions ajoutées par scripts/sync-content.mjs ; une production écrite à la main prime toujours.
 const manualSlugs = new Set(manual.map((p) => p.slug));
+
+// Vidéos publiées : date, liens et lecteur YouTube, tenus automatiquement (registre des publications, voir
+// scripts/sync-content.mjs). S'appliquent à toutes les productions, écrites à la main ou générées : une vidéo
+// publiée se retrouve sur le site sans intervention.
+type Publication = { publishedAt: string; links: Production["links"]; youtubeId?: string };
+const published = ((auto as { publications?: Record<string, Publication> }).publications ?? {}) as Record<string, Publication>;
+const withPublication = (p: Production): Production => {
+  const pub = published[p.slug];
+  if (!pub) return p;
+  const links = [...pub.links, ...p.links.filter((l) => !pub.links.some((x) => x.platform === l.platform))];
+  return { ...p, status: "published", publishedAt: pub.publishedAt, links, youtubeId: pub.youtubeId ?? p.youtubeId };
+};
+
 export const productions: Production[] = [
   ...manual,
   ...(auto.productions as Production[]).filter((p) => !manualSlugs.has(p.slug)),
-];
+].map(withPublication);
 
 /** Année de la frise : champ year, sinon première année de la période. */
 export const productionYear = (p: Production) => p.year ?? Number((p.period.fr.match(/\d{3,4}/) || ["0"])[0]);

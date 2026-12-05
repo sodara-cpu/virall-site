@@ -28,7 +28,7 @@ const genre = (s) =>
   : /ministère|office|institut|cnrs|musée|museum|library|bibliothèque|ligue|sénat|assemblée|national/i.test(s) ? "institution"
   : "article";
 
-const out = { genere_le: exp.genere_le || null, productions: [], sources: {}, images: {} };
+const out = { genere_le: exp.genere_le || null, productions: [], sources: {}, images: {}, publications: {} };
 let nouvellesImages = 0;
 const vus = new Set();
 
@@ -76,6 +76,25 @@ for (const p of exp.productions) {
   };
 }
 
+// Vidéos publiées (registre publication/publications.json de VIRALL_n8n) : date, liens des plateformes et
+// identifiant YouTube pour le lecteur. Appliquées dans content/productions.ts, y compris aux productions écrites à la main.
+// Seuls les liens publics des comptes VIRALL Époques passent ; tout autre lien est ignoré.
+const MOTIFS = {
+  YouTube: /^https:\/\/(www\.)?youtube\.com\/(shorts\/|watch\?v=)[A-Za-z0-9_-]{11}$/,
+  TikTok: /^https:\/\/www\.tiktok\.com\/@virall\.epoques\/video\/\d{8,25}$/,
+  Instagram: /^https:\/\/www\.instagram\.com\/(reel|p)\/[A-Za-z0-9_-]+\/?$/,
+  Facebook: /^https:\/\/(www\.)?facebook\.com\/(reel\/\d+|[A-Za-z0-9.]+\/videos\/\d+)\/?$/,
+  Threads: /^https:\/\/www\.threads\.(com|net)\/@virall\.epoques\/post\/[A-Za-z0-9_-]+\/?$/,
+  X: /^https:\/\/(x|twitter)\.com\/VirallEpoques\/status\/\d+$/,
+};
+for (const [slug, v] of Object.entries(exp.publications || {})) {
+  if (!/^[a-z0-9-]+$/.test(slug) || !v || !/^\d{4}-\d\d-\d\dT/.test(v.publie_le || "")) { console.warn(`Publication ignorée : ${slug}`); continue; }
+  const links = Object.keys(MOTIFS).filter((pl) => MOTIFS[pl].test(v.liens?.[pl] || "")).map((pl) => ({ platform: pl, url: v.liens[pl] }));
+  if (!links.length) { console.warn(`Publication sans lien valide : ${slug}`); continue; }
+  const yt = /^[A-Za-z0-9_-]{11}$/.test(v.youtubeId || "") ? v.youtubeId : undefined;
+  out.publications[slug] = { publishedAt: v.publie_le.slice(0, 10), links, ...(yt && { youtubeId: yt }) };
+}
+
 // La date de génération ne change le fichier que si le contenu change (sinon un commit et un déploiement chaque nuit pour rien).
 const cible = "content/productions.auto.json";
 const sansDate = (o) => JSON.stringify({ ...o, genere_le: null });
@@ -83,4 +102,4 @@ let avant = null;
 try { avant = JSON.parse(fs.readFileSync(cible, "utf8")); } catch {}
 if (avant && sansDate(avant) === sansDate(out)) out.genere_le = avant.genere_le;
 fs.writeFileSync(cible, JSON.stringify(out, null, 1) + "\n");
-console.log(`Synchronisation : ${out.productions.length} production(s) ajoutée(s) automatiquement, ${nouvellesImages} image(s) nouvelle(s). Lancer ensuite npm run images.`);
+console.log(`Synchronisation : ${out.productions.length} production(s) ajoutée(s) automatiquement, ${Object.keys(out.publications).length} vidéo(s) publiée(s), ${nouvellesImages} image(s) nouvelle(s). Lancer ensuite npm run images.`);

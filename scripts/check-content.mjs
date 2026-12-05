@@ -42,6 +42,20 @@ for (const m of prodTs.matchAll(/\n    slug: "([^"]+)",[\s\S]*?\n    status: "(s
   else if (status === "published" && entry[1] !== "verified") errors.push(`Production « ${slug} » publiée avec un dossier de sources non vérifié`);
 }
 
+// Vidéos publiées (registre automatique) : chaque slug doit correspondre à une production du site.
+// Une vidéo publiée dont le dossier est encore en relecture reste affichée (demande du fondateur du 04/12/2026 :
+// une vidéo publiée doit se retrouver sur le site) ; sa page de sources porte alors la mention « relecture en cours ».
+const tousSlugs = new Set([...[...prodTs.matchAll(/\n    slug: "([^"]+)"/g)].map((m) => m[1]), ...(auto.productions || []).map((p) => p.slug)]);
+const enRelecture = [];
+for (const [slug, pub] of Object.entries(auto.publications || {})) {
+  if (!tousSlugs.has(slug)) console.warn(`Publication « ${slug} » sans production sur le site : ignorée à l'affichage`);
+  if (!pub.links?.length) errors.push(`Publication « ${slug} » sans lien`);
+  const manuel = srcTs.match(new RegExp(`\\n  "?${slug}"?: \\{\\n    status: "(verified|review)"`));
+  const st = manuel ? manuel[1] : auto.sources?.[slug]?.status;
+  if (st !== "verified") enRelecture.push(slug);
+}
+if (enRelecture.length) console.log(`Vidéos publiées dont le dossier de sources est en relecture : ${enRelecture.join(", ")}`);
+
 if (errors.length) {
   console.error("Contrôle des contenus : " + errors.length + " problème(s)\n- " + errors.join("\n- "));
   process.exit(1);

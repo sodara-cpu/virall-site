@@ -14,6 +14,7 @@ export function Numbers({ lang }: { lang: Locale }) {
   const items = [
     { value: brands.length, label: d.numbers.brands },
     { value: brands.filter((b) => b.status === "launch").length, label: d.numbers.activeBrands },
+    { value: productions.filter((p) => p.status === "published").length, label: d.numbers.published },
     { value: productions.filter((p) => p.status === "soon").length, label: d.numbers.productions },
     { value: platforms.size, label: d.numbers.platforms },
     { value: sum("followers"), label: d.numbers.followers },

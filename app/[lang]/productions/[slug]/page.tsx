@@ -464,7 +464,7 @@ export default async function ProductionSources({ params }: Params) {
         <div className="wrap">
           {s.status === "review" ? (
             <p role="note" className="mb-10 max-w-[44rem] border-l-2 border-[#b7791f] pl-5 text-[0.98rem] leading-relaxed text-[#5c3a0a]">
-              {ds.review}
+              {p.status === "published" ? ds.reviewPublished : ds.review}
             </p>
           ) : null}
 
