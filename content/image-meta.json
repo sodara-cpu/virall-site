@@ -656,5 +656,27 @@
   ],
   "blur": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAAAwBgCdASoYACoAPu1uq1GppiOipWzJMB2JZwDIIDnhwy3/kn2dxH+grqnghx1cJ6xH8jTlAk9r67IAAP7gS+MYGfxciAICWmYrXGPU+4AdazIesudIhh0o/zD4EvQBk19uc1IQZId//aF1ie1XKPaCsk1n3wlC+H6ibp5v2t+MRBn8D3StP2g64z6x/CVVtoA89wqX60WEPRQVsOtg2YYl0yifDHBJHJphkyMNqGAAAA==",
   "hash": "bc09165b414ee51bd44be4176e08c48a32287db5"
+ },
+ "auto_or_de_france_1940_1": {
+  "w": 1536,
+  "h": 2720,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAADwBgCdASoYACoAPu1mpk4ppaMiKq35MB2JZwDLpBIc9qowY8mTN9vxEKY2B+khTqtS86ZvsxVv9+M9WQI1GR7AAPm9FgLEo6vf8mWPEt1O8iuldwbfUL91MzIHFvabVRvf4j9/Xecd4nMExwnaLleiDur0TcZojTJKvkyYMPYSv5YVyocbsSpm0bfeF2Ylkh+7If3OomySFN9JRIJDW0toKBDMy87WIVype01ZVcjIibt6QZjrf/tmQeffoJF2Ant2MrmodRLLu+v4eg9WCwTx6qPFsfoMaO1tbe2uikXfoL80wTIAAA==",
+  "hash": "48e3080d1ba16f04d89f765bf7db2c57eb491dff"
+ },
+ "auto_or_de_france_1940_2": {
+  "w": 1536,
+  "h": 2720,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAACQBgCdASoYACoAPu1uq1GppiOipWzJMB2JZwDL4Dq0xrzI2QvtvXwtlT/Zs4+ptcSEA69zCkZGrSZViRaAAP5t9/MQdPHGGxhr/0tSFN9pNea1TbLGj3bFFUoRzagBSDqHwFxej7NHD6XPwGjmYhf2vYR3Y59D0TJuwh6CSybYh/yUGsl5lXzD407I6RPrbBnHBWrBVzGypD/rFNuYTUPIy9zXviotFfaTxWzRIoakViV8Upj60F7elNVB326xSVDiMlnJK8/WKpH7Bao4APTgMklyOPe/icY5ykxnWh4AAA==",
+  "hash": "0ef41512454ad5ae4674b04b9430ebcc78c22633"
  }
 }

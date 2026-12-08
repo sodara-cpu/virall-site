@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-05T03:07:01.489Z",
+ "genere_le": "2026-12-08T03:07:01.833Z",
  "productions": [
   {
    "slug": "lady-be-good-1943",
@@ -158,6 +158,32 @@
    "links": []
   },
   {
+   "slug": "or-de-france-1940",
+   "brand": "epoques",
+   "title": {
+    "fr": "Où la France a-t-elle caché son or ?",
+    "en": "Où la France a-t-elle caché son or ?"
+   },
+   "summary": {
+    "fr": "Juin 1940. L'armée allemande entre dans Brest. La veille au soir, cinq navires chargés d'or de la Banque de France ont quitté le port. Le convoi arrive à Dakar le 28 juin. Après l'attaque britannique de Mers el-Kébir, l'or est jugé trop exposé et part en train vers le camp militaire de Thiès. Le 23 septembre 1940, premier jour de l'attaque britannique et française libre sur Dakar, l'ordre est donné de l'envoyer encore plus loin, à Kayes, au Soudan français (l'actuel Mali). Gardé par des employés de la Banque de France, il n'en repartira qu'en 1945.",
+    "en": "Juin 1940. L'armée allemande entre dans Brest. La veille au soir, cinq navires chargés d'or de la Banque de France ont quitté le port. Le convoi arrive à Dakar le 28 juin. Après l'attaque britannique de Mers el-Kébir, l'or est jugé trop exposé et part en train vers le camp militaire de Thiès. Le 23 septembre 1940, premier jour de l'attaque britannique et française libre sur Dakar, l'ordre est donné de l'envoyer encore plus loin, à Kayes, au Soudan français (l'actuel Mali). Gardé par des employés de la Banque de France, il n'en repartira qu'en 1945."
+   },
+   "period": {
+    "fr": "1940 – 1945",
+    "en": "1940 – 1945"
+   },
+   "category": {
+    "fr": "Histoire",
+    "en": "History"
+   },
+   "format": "vertical",
+   "durationSec": 84,
+   "status": "soon",
+   "publishedAt": null,
+   "image": "auto_or_de_france_1940_1",
+   "links": []
+  },
+  {
    "slug": "surcouf-1942",
    "brand": "epoques",
    "title": {
@@ -213,7 +239,7 @@
  "sources": {
   "lady-be-good-1943": {
    "status": "review",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "established": {
     "fr": [
      "Le carnet de Robert Toner commence, à la date du 4 avril 1943 : « got lost returning, out of gas, jumped, landed in the desert at 2:00 in morning » (traduit : « Perdus au retour, plus d'essence, on a sauté »)",
@@ -355,7 +381,7 @@
   },
   "enfants-caches-saisonniers": {
    "status": "review",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "established": {
     "fr": [
      "« Enfant, j'ai été pratiquement enfermé pendant deux ans et demi. », phrase de Luigi Fragale",
@@ -487,7 +513,7 @@
   },
   "lal-bihari-mort-vivant": {
    "status": "review",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "established": {
     "fr": [
      "« The price of my death was Rs 300 » (traduit : « Le prix de ma mort, c'était trois cents roupies »), phrase de Lal Bihari",
@@ -615,7 +641,7 @@
   },
   "roland-garros-aviateur": {
    "status": "review",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "established": {
     "fr": [
      "Roland Garros est né le 6 octobre 1888 à Saint-Denis de La Réunion",
@@ -745,7 +771,7 @@
   },
   "addi-ba-tirailleur": {
    "status": "review",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "established": {
     "fr": [
      "Les nazis l'ont torturé pour avoir des noms ; il n'en a donné aucun (torturé, il ne parle pas)",
@@ -877,7 +903,7 @@
   },
   "victor-basch-1944": {
    "status": "review",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "established": {
     "fr": [
      "Victor Basch avait quatre-vingts ans le 10 janvier 1944 (né le 18 août 1863 à Budapest)",
@@ -1013,9 +1039,129 @@
     }
    ]
   },
+  "or-de-france-1940": {
+   "status": "review",
+   "updated": "2026-12-08",
+   "established": {
+    "fr": [
+     "Les troupes allemandes entrent dans Brest le 19 juin 1940",
+     "La veille, le 18 juin 1940 à 18 h 45, cinq navires chargés d'or quittent Brest (Ville d'Oran, Ville d'Alger, El Djezaïr, El Mansour, El Kantara)",
+     "En juin 1940, l'armée allemande envahit la France",
+     "Environ 900 tonnes d'or venues d'une soixantaine de succursales sont rassemblées à Brest, dans la casemate du fort du Portzic (30 mai - 13 juin 1940)",
+     "Les caisses sont transportées du fort du Portzic aux quais de Laninon du 15 au 18 juin",
+     "Le convoi de Brest passe par Casablanca (21 juin) puis arrive à Dakar le 28 juin 1940 avec 1 120 tonnes",
+     "Le 3 juillet 1940, à Mers el-Kébir, la flotte britannique ouvre le feu sur la flotte française",
+     "Après Mers el-Kébir, l'or de Dakar est jugé trop exposé et transporté par le chemin de fer Dakar-Bamako au camp militaire de Thiès, à 70 km de Dakar",
+     "Le 23 septembre 1940, premier jour de l'attaque britannique et française libre sur Dakar, l'ordre est donné de transporter l'or de Thiès à Kayes (Soudan français)",
+     "Kayes est une ville du Soudan français (actuel Mali), sur la ligne Dakar-Niger, à plusieurs centaines de kilomètres de la côte",
+     "À Kayes, l'or reste sous la garde d'employés de la Banque de France",
+     "L'or de Kayes repart vers Dakar puis Toulon en septembre 1945"
+    ],
+    "en": [
+     "Les troupes allemandes entrent dans Brest le 19 juin 1940",
+     "La veille, le 18 juin 1940 à 18 h 45, cinq navires chargés d'or quittent Brest (Ville d'Oran, Ville d'Alger, El Djezaïr, El Mansour, El Kantara)",
+     "En juin 1940, l'armée allemande envahit la France",
+     "Environ 900 tonnes d'or venues d'une soixantaine de succursales sont rassemblées à Brest, dans la casemate du fort du Portzic (30 mai - 13 juin 1940)",
+     "Les caisses sont transportées du fort du Portzic aux quais de Laninon du 15 au 18 juin",
+     "Le convoi de Brest passe par Casablanca (21 juin) puis arrive à Dakar le 28 juin 1940 avec 1 120 tonnes",
+     "Le 3 juillet 1940, à Mers el-Kébir, la flotte britannique ouvre le feu sur la flotte française",
+     "Après Mers el-Kébir, l'or de Dakar est jugé trop exposé et transporté par le chemin de fer Dakar-Bamako au camp militaire de Thiès, à 70 km de Dakar",
+     "Le 23 septembre 1940, premier jour de l'attaque britannique et française libre sur Dakar, l'ordre est donné de transporter l'or de Thiès à Kayes (Soudan français)",
+     "Kayes est une ville du Soudan français (actuel Mali), sur la ligne Dakar-Niger, à plusieurs centaines de kilomètres de la côte",
+     "À Kayes, l'or reste sous la garde d'employés de la Banque de France",
+     "L'or de Kayes repart vers Dakar puis Toulon en septembre 1945"
+    ]
+   },
+   "reading": {
+    "fr": "Les Allemands ont manqué l'or d'une seule journée à Brest",
+    "en": "Les Allemands ont manqué l'or d'une seule journée à Brest"
+   },
+   "references": [
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia, « Évacuation de l'or de la Banque de France » (19 juin : entrée des troupes allemandes à Brest)"
+    },
+    {
+     "kind": "article",
+     "title": "Histoire de la campagne de France (prise de Brest le 19 juin 1940)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia, « Évacuation de l'or de la Banque de France » (d'après T. Gaston-Breton, 2002, et L. Lamoureux, Revue des Deux Mondes)"
+    },
+    {
+     "kind": "article",
+     "title": "Histochronum, « Soustraire l'or français aux nazis » (départ de Brest le 18 juin)"
+    },
+    {
+     "kind": "article",
+     "title": "Connaissance générale (campagne de France, mai-juin 1940)"
+    },
+    {
+     "kind": "article",
+     "title": "Base de connaissances Virall (EPO-20261128-1)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia, « Évacuation de l'or de la Banque de France » (900 t, 16 000 caisses et sacs, 60 succursales, fort du Portzic)"
+    },
+    {
+     "kind": "article",
+     "title": "B. Peyret, Académie des sciences d'outre-mer, 2024 (736 t résiduelles concentrées au fort du Portzic)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia, « Évacuation de l'or de la Banque de France »"
+    },
+    {
+     "kind": "article",
+     "title": "Histochronum"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia, « Bataille de Dakar » (1 100 t rapatriées à Dakar, embarquées du 30 mai au 18 juin 1940)"
+    },
+    {
+     "kind": "article",
+     "title": "Le Tribunal du Net (Dakar 1 100 t)"
+    },
+    {
+     "kind": "article",
+     "title": "Connaissance générale (opération Catapult, 3 juillet 1940)"
+    },
+    {
+     "kind": "article",
+     "title": "Le Tribunal du Net (« après l'attaque britannique de Mers el-Kébir début juillet »)"
+    },
+    {
+     "kind": "article",
+     "title": "Gold-Eagle, « French Gold in World War II » (train vers le fort de Thiès)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia, « Bataille de Dakar » (ordre du gouverneur général Boisson et du général Barrau, 23 septembre 1940)"
+    },
+    {
+     "kind": "article",
+     "title": "Sciencepost (« le 23 septembre 1940, le premier jour de l'offensive franco-anglaise sur Dakar, l'or est transféré du camp de Thiès vers Kayes »)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia, « Kayes »"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia, « Dakar-Niger Railway »"
+    },
+    {
+     "kind": "article",
+     "title": "Le Tribunal du Net (« à des centaines de kilomètres de la côte »)"
+    }
+   ]
+  },
   "surcouf-1942": {
    "status": "review",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "established": {
     "fr": [
      "Le Surcouf est le plus grand sous-marin du monde à son époque",
@@ -1143,7 +1289,7 @@
   },
   "guillaumet-andes-1930": {
    "status": "review",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "established": {
     "fr": [
      "Le vendredi 13 juin 1930, Henri Guillaumet, pilote de l'Aéropostale, quitte Santiago du Chili avec le courrier pour traverser les Andes ; la veille, la tempête l'avait fait renoncer",
@@ -1411,6 +1557,28 @@
    "ai": true,
    "reconstitution": true
   },
+  "auto_or_de_france_1940_1": {
+   "alt": {
+    "fr": "Reconstitution de la production « Où la France a-t-elle caché son or ? »",
+    "en": "Reconstruction from the production \"Où la France a-t-elle caché son or ?\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (or-de-france-1940)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_or_de_france_1940_2": {
+   "alt": {
+    "fr": "Reconstitution de la production « Où la France a-t-elle caché son or ? »",
+    "en": "Reconstruction from the production \"Où la France a-t-elle caché son or ?\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (or-de-france-1940)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
   "auto_surcouf_1942_1": {
    "alt": {
     "fr": "Reconstitution de la production « Où a disparu le plus grand sous-marin du monde ? »",
@@ -1614,6 +1782,28 @@
     }
    ],
    "youtubeId": "1V6K1kfWkmo"
+  },
+  "or-de-france-1940": {
+   "publishedAt": "2026-12-07",
+   "links": [
+    {
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/shorts/w4OB_BgNZh0"
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DgqPf_xOBvk/"
+    },
+    {
+     "platform": "Facebook",
+     "url": "https://facebook.com/reel/1709697917467528"
+    },
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@virall.epoques/post/DgqO3QnBZiS"
+    }
+   ],
+   "youtubeId": "w4OB_BgNZh0"
   },
   "roland-garros-aviateur": {
    "publishedAt": "2026-11-30",
