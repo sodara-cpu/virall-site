@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-08T03:07:01.833Z",
+ "genere_le": "2026-12-10T03:07:01.124Z",
  "productions": [
   {
    "slug": "lady-be-good-1943",
@@ -239,7 +239,7 @@
  "sources": {
   "lady-be-good-1943": {
    "status": "review",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "established": {
     "fr": [
      "Le carnet de Robert Toner commence, à la date du 4 avril 1943 : « got lost returning, out of gas, jumped, landed in the desert at 2:00 in morning » (traduit : « Perdus au retour, plus d'essence, on a sauté »)",
@@ -381,7 +381,7 @@
   },
   "enfants-caches-saisonniers": {
    "status": "review",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "established": {
     "fr": [
      "« Enfant, j'ai été pratiquement enfermé pendant deux ans et demi. », phrase de Luigi Fragale",
@@ -513,7 +513,7 @@
   },
   "lal-bihari-mort-vivant": {
    "status": "review",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "established": {
     "fr": [
      "« The price of my death was Rs 300 » (traduit : « Le prix de ma mort, c'était trois cents roupies »), phrase de Lal Bihari",
@@ -641,7 +641,7 @@
   },
   "roland-garros-aviateur": {
    "status": "review",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "established": {
     "fr": [
      "Roland Garros est né le 6 octobre 1888 à Saint-Denis de La Réunion",
@@ -771,7 +771,7 @@
   },
   "addi-ba-tirailleur": {
    "status": "review",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "established": {
     "fr": [
      "Les nazis l'ont torturé pour avoir des noms ; il n'en a donné aucun (torturé, il ne parle pas)",
@@ -903,7 +903,7 @@
   },
   "victor-basch-1944": {
    "status": "review",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "established": {
     "fr": [
      "Victor Basch avait quatre-vingts ans le 10 janvier 1944 (né le 18 août 1863 à Budapest)",
@@ -1041,7 +1041,7 @@
   },
   "or-de-france-1940": {
    "status": "review",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "established": {
     "fr": [
      "Les troupes allemandes entrent dans Brest le 19 juin 1940",
@@ -1161,7 +1161,7 @@
   },
   "surcouf-1942": {
    "status": "review",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "established": {
     "fr": [
      "Le Surcouf est le plus grand sous-marin du monde à son époque",
@@ -1289,7 +1289,7 @@
   },
   "guillaumet-andes-1930": {
    "status": "review",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "established": {
     "fr": [
      "Le vendredi 13 juin 1930, Henri Guillaumet, pilote de l'Aéropostale, quitte Santiago du Chili avec le courrier pour traverser les Andes ; la veille, la tempête l'avait fait renoncer",
@@ -1691,6 +1691,32 @@
    ],
    "youtubeId": "A7BQuNMWRA4"
   },
+  "foch-fils-gendre-1914": {
+   "publishedAt": "2026-12-09",
+   "links": [
+    {
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/shorts/FcmqNKw69VY"
+    },
+    {
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@virall.epoques/video/7717218256825699606"
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DguHJUjBMyx/"
+    },
+    {
+     "platform": "Facebook",
+     "url": "https://facebook.com/reel/1461629192212430"
+    },
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@virall.epoques/post/DguG_RPAw2h"
+    }
+   ],
+   "youtubeId": "FcmqNKw69VY"
+  },
   "formose": {
    "publishedAt": "2026-11-28",
    "links": [
@@ -1804,6 +1830,24 @@
     }
    ],
    "youtubeId": "w4OB_BgNZh0"
+  },
+  "proces-marie-antoinette-1793": {
+   "publishedAt": "2026-12-08",
+   "links": [
+    {
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/watch?v=JyHqN3zFinA"
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/Dgr4FvFT9Bn/"
+    },
+    {
+     "platform": "Facebook",
+     "url": "https://facebook.com/reel/1744505107079593"
+    }
+   ],
+   "youtubeId": "JyHqN3zFinA"
   },
   "roland-garros-aviateur": {
    "publishedAt": "2026-11-30",
