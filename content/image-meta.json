@@ -678,5 +678,57 @@
   ],
   "blur": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAACQBgCdASoYACoAPu1uq1GppiOipWzJMB2JZwDL4Dq0xrzI2QvtvXwtlT/Zs4+ptcSEA69zCkZGrSZViRaAAP5t9/MQdPHGGxhr/0tSFN9pNea1TbLGj3bFFUoRzagBSDqHwFxej7NHD6XPwGjmYhf2vYR3Y59D0TJuwh6CSybYh/yUGsl5lXzD407I6RPrbBnHBWrBVzGypD/rFNuYTUPIy9zXviotFfaTxWzRIoakViV8Upj60F7elNVB326xSVDiMlnJK8/WKpH7Bao4APTgMklyOPe/icY5ykxnWh4AAA==",
   "hash": "0ef41512454ad5ae4674b04b9430ebcc78c22633"
+ },
+ "auto_foch_fils_gendre_1914_1": {
+  "w": 2720,
+  "h": 1536,
+  "widths": [
+   480,
+   800,
+   1280,
+   1920,
+   2560
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JYwC2yB3+nVnKQLazSkLgAP7gBcgwtJhpG2EnsiSuS8vhdChZ5J+ofMgfKNd7PkVcX7GOQ6CkdJSKulxaOHrS99ptjgzXaaJeMm3i+R7mllAPctxUvy/2Tbj+QHepnbqVB1tqUiS4HtK0KrNRD9v/opJXQUwoxgAAAA==",
+  "hash": "bcacafabfc2bf24745612f8c7bd1eddcce0da511"
+ },
+ "auto_foch_fils_gendre_1914_2": {
+  "w": 2720,
+  "h": 1536,
+  "widths": [
+   480,
+   800,
+   1280,
+   1920,
+   2560
+  ],
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoYAA4APu1iqk2ppaQiMAgBMB2JZQCw7CLHYRhpz1IwX+m5JgAA+Qj2/hRvUjA8hHKZFcfh1Z8p9xD3+1d5Q39wz1pFutgFURS85g2/L2Q+mE/VlTEDt4HZ5v65UOUD3araZtFNgb5uL+dS1QXybeBGiin2m5HSVHRoJug21DbICzIeGYuAAA==",
+  "hash": "56bcdac16b422563eca5b6e4b079da7095a94ffe"
+ },
+ "auto_proces_marie_antoinette_1793_1": {
+  "w": 2720,
+  "h": 1536,
+  "widths": [
+   480,
+   800,
+   1280,
+   1920,
+   2560
+  ],
+  "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZwDKACPXc2TrLE+7es8P63gAAP7w2sc/IAgaQHCx6DA3Xr2NnCuERD9FqKd/FVqHyp3MTeDuY3xjqiEvQ7nc97TJwMek1aKQ/JmGFC0scm738fByDIIiezoM5TU4BPkhMVAA",
+  "hash": "e9b40df787442d2c57c70c23be78f83d03bbd9e9"
+ },
+ "auto_proces_marie_antoinette_1793_2": {
+  "w": 2720,
+  "h": 1536,
+  "widths": [
+   480,
+   800,
+   1280,
+   1920,
+   2560
+  ],
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JaQDE3agBO+WjiH7CxIAA/ujyCn34T/aogzkwAhgypIN0YnOsFSocl48tJkKD9i+yLKRZmzhrZwcmM7cXR7y/Sq9JMmKHVNajlU1PflVhhxx870vOnMdxGF2mqhroMKQ29Rtv5vLngixa0V+AAA==",
+  "hash": "3ae63ffa1aae41b576ba5c9b5ecd4a1a293ba5a5"
  }
 }
