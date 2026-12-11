@@ -1,5 +1,5 @@
 import { href, routes, t, type Locale } from "@/content/i18n";
-import { productions } from "@/content/productions";
+import { isVisible, productions } from "@/content/productions";
 import { quiz } from "@/content/quiz";
 import { sourceFile } from "@/content/sources";
 import { PageHeader } from "@/components/page-header";
@@ -19,7 +19,8 @@ export default async function QuizPage({ params }: { params: Promise<{ lang: Loc
   const questions: QuizQuestion[] = quiz
     .map((q) => {
       const p = productions.find((x) => x.slug === q.slug);
-      if (!p || !sourceFile(p.slug)) return null;
+      // Une production retirée ne doit plus apparaître, ni dans le jeu ni via son dossier.
+      if (!p || !isVisible(p) || !sourceFile(p.slug)) return null;
       return {
         statement: q.statement[lang],
         answer: q.answer,

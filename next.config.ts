@@ -11,7 +11,6 @@ const config: NextConfig = {
   env: { NEXT_PUBLIC_BASE_PATH: basePath },
   poweredByHeader: false,
   reactStrictMode: true,
-  experimental: { inlineCss: true },
 };
 
 export default config;

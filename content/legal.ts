@@ -16,7 +16,7 @@ export const legal: Record<"legal" | "privacy" | "cookies", Record<Locale, Legal
         title: "Propriété intellectuelle",
         body: [
           "La marque VIRALL, les noms des marques VIRALL Époques, Rire, Fiction, Cité et Pro, les logos, les textes, les images et les vidéos de ce site sont la propriété de VIRALL, sauf mention contraire. Toute reproduction sans autorisation écrite est interdite.",
-          "Les polices Fraunces et Inter sont utilisées sous licence SIL Open Font License 1.1.",
+          "Les polices Fraunces, EB Garamond et Inter sont utilisées sous licence SIL Open Font License 1.1.",
         ],
       },
       {
@@ -34,7 +34,7 @@ export const legal: Record<"legal" | "privacy" | "cookies", Record<Locale, Legal
         title: "Intellectual property",
         body: [
           "The VIRALL trademark, the names of the VIRALL Époques, Rire, Fiction, Cité and Pro brands, the logos, texts, images and videos on this site belong to VIRALL unless stated otherwise. Any reproduction without written permission is prohibited.",
-          "The Fraunces and Inter typefaces are used under the SIL Open Font License 1.1.",
+          "The Fraunces, EB Garamond and Inter typefaces are used under the SIL Open Font License 1.1.",
         ],
       },
       {
@@ -64,9 +64,9 @@ export const legal: Record<"legal" | "privacy" | "cookies", Record<Locale, Legal
         ],
       },
       {
-        title: "Application interne « VIRALL n8n »",
+        title: "Application interne de gestion éditoriale",
         body: [
-          "L'application « VIRALL n8n » est un outil interne d'organisation éditoriale utilisé uniquement par l'équipe de VIRALL. Elle n'est pas proposée au public.",
+          "L'application interne de gestion éditoriale de VIRALL est un outil d'organisation utilisé uniquement par l'équipe de VIRALL. Elle n'est pas proposée au public.",
           "Données Google utilisées : Google Sheets (lecture et écriture du tableau de pilotage éditorial de VIRALL), Gmail (envoi de courriels de notification au compte de l'équipe), Google Drive (métadonnées et fichiers créés ou ouverts avec l'application, uniquement pour accéder au tableau de pilotage).",
           "Ces données servent uniquement au fonctionnement de l'outil. Elles sont traitées sur un ordinateur de l'équipe, ne sont ni vendues, ni louées, ni transmises à des tiers, et ne servent ni à la publicité ni à entraîner des modèles d'IA. L'utilisation des données reçues des API Google respecte le Règlement sur les données utilisateur des services d'API Google, y compris les exigences d'utilisation limitée.",
           "L'accès peut être retiré à tout moment depuis la page « Applications tierces » du compte Google concerné (myaccount.google.com/connections).",
@@ -96,9 +96,9 @@ export const legal: Record<"legal" | "privacy" | "cookies", Record<Locale, Legal
         ],
       },
       {
-        title: "Internal application \"VIRALL n8n\"",
+        title: "Internal editorial management application",
         body: [
-          "The \"VIRALL n8n\" application is an internal editorial organisation tool used only by the VIRALL team. It is not offered to the public.",
+          "VIRALL's internal editorial management application is an organisation tool used only by the VIRALL team. It is not offered to the public.",
           "Google data used: Google Sheets (reading and writing VIRALL's editorial planning sheet), Gmail (sending notification emails to the team account), Google Drive (metadata and files created or opened with the application, only to access the planning sheet).",
           "This data is used only to run the tool. It is processed on a team computer, is never sold, rented or shared with third parties, and is not used for advertising or to train AI models. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.",
           "Access can be revoked at any time from the \"Third-party apps\" page of the Google account concerned (myaccount.google.com/connections).",
@@ -124,7 +124,7 @@ export const legal: Record<"legal" | "privacy" | "cookies", Record<Locale, Legal
         title: "Contenus tiers",
         body: [
           "Les vidéos YouTube intégrées ne se chargent qu'après un clic de votre part. Avant ce clic, aucune donnée n'est envoyée à YouTube. Après le clic, YouTube peut déposer des cookies selon sa propre politique.",
-          "Les liens vers nos comptes YouTube, TikTok, Instagram et Facebook ouvrent ces plateformes, qui appliquent leurs propres règles.",
+          "Les liens vers nos comptes YouTube, TikTok, Instagram, Facebook, X et Threads ouvrent ces plateformes, qui appliquent leurs propres règles.",
         ],
       },
       {
@@ -143,7 +143,7 @@ export const legal: Record<"legal" | "privacy" | "cookies", Record<Locale, Legal
         title: "Third-party content",
         body: [
           "Embedded YouTube videos only load after you click. Before that click, no data is sent to YouTube. After it, YouTube may set cookies under its own policy.",
-          "Links to our YouTube, TikTok, Instagram and Facebook accounts open those platforms, which apply their own rules.",
+          "Links to our YouTube, TikTok, Instagram, Facebook, X and Threads accounts open those platforms, which apply their own rules.",
         ],
       },
       {

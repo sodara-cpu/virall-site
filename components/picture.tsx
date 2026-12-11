@@ -15,10 +15,12 @@ type Props = {
   fill?: boolean;
   /** Mention IA courte, pour les petites images. */
   shortCaption?: boolean;
+  /** Image décorative (alt vide) : quand un texte voisin nomme déjà le lien ou le bouton. */
+  decorative?: boolean;
 };
 
 /** Image responsive AVIF/WebP avec mention IA conforme à la charte (mention en crédit, comme une légende photo de presse). */
-export function Picture({ id, lang, sizes = "100vw", className = "", imgClassName = "", priority, caption, captionClassName = "", fill, shortCaption }: Props) {
+export function Picture({ id, lang, sizes = "100vw", className = "", imgClassName = "", priority, caption, captionClassName = "", fill, shortCaption, decorative }: Props) {
   const info = imageInfo(id);
   if (!info) return <div className={`bg-encre-2 ${className}`} aria-hidden />;
   const src = (w: number, ext: string) => asset(`/img/${id}-${w}.${ext}`);
@@ -38,7 +40,7 @@ export function Picture({ id, lang, sizes = "100vw", className = "", imgClassNam
           src={src(largest, "webp")}
           width={info.w}
           height={info.h}
-          alt={info.alt[lang]}
+          alt={decorative ? "" : info.alt[lang]}
           loading={priority ? "eager" : "lazy"}
           fetchPriority={priority ? "high" : undefined}
           decoding={priority ? "sync" : "async"}

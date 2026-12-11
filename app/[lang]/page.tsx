@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { brands, getBrand } from "@/content/brands";
 import { href, routes, t, type Locale } from "@/content/i18n";
-import { formatDuration, productions } from "@/content/productions";
+import { formatDuration, isVisible, productions, sortForDisplay } from "@/content/productions";
 import { Picture } from "@/components/picture";
 import { ProductionCard } from "@/components/production-card";
 import { Universes } from "@/components/universes";
@@ -19,8 +19,15 @@ export default async function Home({ params }: { params: Promise<{ lang: Locale 
   const d = t(lang);
   const h = d.home;
 
-  const latest = [...productions].reverse().slice(0, 4);
+  // Les quatre dernières vidéos publiées, de la plus récente à la plus ancienne.
+  const latest = productions
+    .filter(isVisible)
+    .filter((p) => p.status === "published")
+    .sort(sortForDisplay)
+    .slice(0, 4);
   const [leadStory, ...rail] = latest;
+  // Adresse YouTube d'Époques, tenue dans content/brands.ts : pas de bouton si elle manque.
+  const youtube = getBrand("epoques")?.socials.find((s) => s.platform === "YouTube");
 
   return (
     <>
@@ -46,10 +53,12 @@ export default async function Home({ params }: { params: Promise<{ lang: Locale 
           <div className="mt-8 grid gap-8 lg:grid-cols-12 lg:items-end">
             <p className="dek max-w-xl text-blanc/90 lg:col-span-6">{h.subtitle}</p>
             <div className="flex flex-wrap items-center gap-x-8 gap-y-4 lg:col-span-6 lg:justify-end" style={{ animation: "line-in .9s var(--ease-cine) .25s both" }}>
-              <Link href="#univers" className="btn bg-blanc text-encre hover:bg-papier">
-                {h.ctaUniverses}
-                <span aria-hidden className="btn-arrow">↓</span>
-              </Link>
+              {youtube ? (
+                <a href={youtube.url} target="_blank" rel="noopener" className="btn bg-blanc text-encre hover:bg-papier">
+                  {h.ctaSubscribe}
+                  <span aria-hidden className="btn-arrow">↗</span>
+                </a>
+              ) : null}
               <Link href={href(lang, routes.productions)} className="text-link inline-flex min-h-11 items-center gap-2 text-[0.95rem] font-semibold">
                 {h.ctaProductions}
                 <span aria-hidden>→</span>

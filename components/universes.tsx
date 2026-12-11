@@ -41,7 +41,8 @@ export function Universes({ items, cta }: { items: UniverseItem[]; cta: string }
     return () => io.disconnect();
   }, []);
 
-  const current = items[active];
+  if (!items.length) return null;
+  const current = items[Math.min(active, items.length - 1)];
   const rotation = 12 - current.bladeAngle;
   const bladeColors = items.map((it, i) => (i === active ? it.color : "#141B2D"));
 
@@ -82,7 +83,8 @@ export function Universes({ items, cta }: { items: UniverseItem[]; cta: string }
             onFocus={() => setActive(i)}
           >
             <Link href={it.href} className="group block">
-              <div className="mb-6 overflow-hidden lg:hidden">{it.imageMobile}</div>
+              {/* Image décorative : le titre de la marque nomme déjà le lien */}
+              <div aria-hidden="true" className="mb-6 overflow-hidden lg:hidden">{it.imageMobile}</div>
               <p className="kicker">
                 <span style={{ color: `color-mix(in srgb, ${it.color} 80%, #141B2D)` }}>{it.domain}</span>
                 <span className="text-ardoise"> · {it.status}</span>

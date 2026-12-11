@@ -40,6 +40,8 @@ export type SourceFile = {
   /** Interprétation présentée comme telle dans la vidéo */
   reading?: Record<Locale, string>;
   references: Reference[];
+  /** Pas de traduction anglaise (dossier automatique) */
+  enMissing?: boolean;
   /** Points soumis à un historien, publiés tant qu'ils ne sont pas tranchés */
   openQuestions?: Record<Locale, string[]>;
   /**
@@ -541,7 +543,17 @@ const manualSources: Record<string, SourceFile> = {
 };
 
 // Dossiers générés par scripts/sync-content.mjs : le dossier écrit à la main prime.
-export const sources: Record<string, SourceFile> = { ...(auto.sources as Record<string, SourceFile>), ...manualSources };
+// Dossiers automatiques sans anglais : repli sur le français pour l'affichage, enMissing conservé.
+const repli = <T,>(r: Partial<Record<Locale, T>> | undefined): Record<Locale, T> | undefined => (r ? ({ fr: r.fr, en: r.en ?? r.fr } as Record<Locale, T>) : undefined);
+const autoSources = Object.fromEntries(
+  Object.entries(auto.sources as unknown as Record<string, SourceFile>).map(([k, f]) => [k, {
+    ...f,
+    established: repli(f.established) ?? { fr: [], en: [] },
+    labels: repli(f.labels), debated: repli(f.debated), legend: repli(f.legend),
+    simplifications: repli(f.simplifications), reading: repli(f.reading),
+  } as SourceFile]),
+);
+export const sources: Record<string, SourceFile> = { ...autoSources, ...manualSources };
 
 export const sourceFile = (slug: string) => sources[slug] ?? null;
 

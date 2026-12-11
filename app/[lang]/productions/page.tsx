@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getBrand } from "@/content/brands";
 import { href, routes, t, type Locale } from "@/content/i18n";
-import { formatDuration, productions } from "@/content/productions";
+import { formatDuration, isVisible, productions, sortForDisplay } from "@/content/productions";
 import { sourceFile } from "@/content/sources";
 import { PageHeader } from "@/components/page-header";
 import { Picture } from "@/components/picture";
@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
 export default async function Productions({ params }: { params: Promise<{ lang: Locale }> }) {
   const { lang } = await params;
   const d = t(lang);
+  const list = productions.filter(isVisible).sort(sortForDisplay);
   return (
     <>
       <PageHeader title={d.productions.title} lead={d.productions.intro} />
@@ -33,7 +34,7 @@ export default async function Productions({ params }: { params: Promise<{ lang: 
         </div>
       </section>
       <div className="dark-zone bg-encre text-blanc">
-        {productions.map((p, i) => {
+        {list.map((p, i) => {
           const brand = getBrand(p.brand);
           const duration = formatDuration(p.durationSec);
           const poster = <Picture id={p.image} lang={lang} fill sizes="(min-width:1024px) 34vw, 100vw" priority={i === 0} />;

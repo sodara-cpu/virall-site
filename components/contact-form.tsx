@@ -35,7 +35,7 @@ export function ContactForm({ d, email }: { d: Dict["contact"]; email: string })
   }
 
   const input =
-    "mt-2 w-full rounded-[2px] border border-encre/20 bg-blanc px-4 py-3.5 text-base outline-none transition-colors focus:border-accent aria-[invalid=true]:border-[#B42318]";
+    "mt-2 w-full rounded-[2px] border border-ardoise bg-blanc px-4 py-3.5 text-base transition-colors focus:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent aria-[invalid=true]:border-[#B42318]";
   const label = "text-sm font-semibold";
   const errorText = (k: Field) =>
     errors[k] ? (

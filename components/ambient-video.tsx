@@ -8,7 +8,20 @@ export function AmbientVideo({ src, poster, label, className = "", pauseLabel, p
   const ref = useRef<HTMLVideoElement>(null);
   const [paused, setPaused] = useState(true);
   const [userPaused, setUserPaused] = useState(false);
+  const userStarted = useRef(false);
   const [near, setNear] = useState(false);
+  // Préférences lues une seule fois : animations réduites, économie de données
+  const prefs = useRef<{ reduce: boolean; saveData: boolean } | null>(null);
+  const getPrefs = () => {
+    if (!prefs.current) {
+      const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+      prefs.current = {
+        reduce: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+        saveData: !!conn?.saveData,
+      };
+    }
+    return prefs.current;
+  };
 
   // Charge l'affiche seulement à l'approche de la vidéo
   useEffect(() => {
@@ -22,7 +35,9 @@ export function AmbientVideo({ src, poster, label, className = "", pauseLabel, p
   useEffect(() => {
     const v = ref.current;
     if (!v) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const { reduce, saveData } = getPrefs();
+    // Pas de lecture automatique si le visiteur réduit les animations ou économise ses données : il lance la vidéo lui-même.
+    if ((reduce || saveData) && !userStarted.current) {
       setUserPaused(true);
       return;
     }
@@ -41,6 +56,7 @@ export function AmbientVideo({ src, poster, label, className = "", pauseLabel, p
     const v = ref.current;
     if (!v) return;
     if (v.paused) {
+      userStarted.current = true;
       setUserPaused(false);
       v.play().then(() => setPaused(false)).catch(() => {});
     } else {
@@ -53,8 +69,12 @@ export function AmbientVideo({ src, poster, label, className = "", pauseLabel, p
   return (
     <div className={`relative ${className}`}>
       <video ref={ref} className="absolute inset-0 h-full w-full object-cover" src={asset(src)} poster={near ? asset(poster) : undefined} muted loop playsInline preload="none" aria-label={label} />
-      <button type="button" onClick={toggle} className="absolute bottom-0 left-0 z-10 min-h-11 bg-encre/75 px-3 py-1.5 text-xs font-semibold text-blanc hover:bg-encre">
-        {paused ? `▶ ${playLabel}` : `❚❚ ${pauseLabel}`}
+      <button
+        type="button"
+        onClick={toggle}
+        className="absolute bottom-0 left-0 z-10 min-h-11 bg-encre/75 px-3 py-1.5 text-xs font-semibold text-blanc hover:bg-encre"
+      >
+        <span aria-hidden="true">{paused ? "▶" : "❚❚"}</span> {paused ? playLabel : pauseLabel}
       </button>
     </div>
   );

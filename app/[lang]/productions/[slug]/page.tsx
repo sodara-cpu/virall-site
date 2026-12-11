@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getBrand } from "@/content/brands";
 import { href, locales, routes, t, type Locale } from "@/content/i18n";
-import { chronological, formatDuration, productionYear, productions } from "@/content/productions";
+import { chronological, formatDuration, isVisible, productionYear, productions } from "@/content/productions";
 import {
   checkLabels,
   refAnchor,
@@ -12,7 +12,7 @@ import {
   type Reference,
   type SourceFile,
 } from "@/content/sources";
-import { JsonLd } from "@/components/json-ld";
+import { JsonLd, ORG_ID } from "@/components/json-ld";
 import { Picture } from "@/components/picture";
 import { ProductionCard } from "@/components/production-card";
 import { VideoFacade } from "@/components/video-facade";
@@ -20,7 +20,7 @@ import { ReadingProgress } from "@/components/reading-progress";
 import { SourceLinks } from "@/components/source-links";
 import { domainOf, formatDate } from "@/lib/format";
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/paths";
-import { pageMeta } from "@/lib/seo";
+import { hasEnglish, ogImage, pageMeta } from "@/lib/seo";
 
 type Params = { params: Promise<{ lang: Locale; slug: string }> };
 type Dict = ReturnType<typeof t>;
@@ -31,7 +31,7 @@ export const dynamicParams = false;
 export function generateStaticParams() {
   return locales.flatMap((lang) =>
     productions
-      .filter((p) => sourceFile(p.slug))
+      .filter((p) => isVisible(p) && sourceFile(p.slug))
       .map((p) => ({ lang, slug: p.slug })),
   );
 }
@@ -39,15 +39,27 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Params) {
   const { lang, slug } = await params;
   const p = productions.find((x) => x.slug === slug);
-  if (!p) return {};
+  const s = sourceFile(slug);
+  if (!p || !s) return {};
+  // Dossier sans traduction anglaise : la version anglaise montre le texte français, hors index,
+  // et aucune des deux versions ne déclare d'équivalent anglais.
+  const frenchOnly = !hasEnglish(p, s);
+  const view: Locale = frenchOnly ? "fr" : lang;
   return pageMeta(
     lang,
     `${routes.productions}/${slug}`,
-    `${p.title[lang]} · ${t(lang).sources.kicker}`,
-    p.summary[lang],
+    `${p.title[view]} · ${t(view).sources.kicker}`,
+    p.summary[view],
     p.image,
+    { type: "article", frenchOnly, noindex: frenchOnly && lang !== "fr", publishedTime: p.publishedAt, modifiedTime: s.updated },
   );
 }
+
+/** Texte d'une autre production dans la langue de la page, ou en français s'il n'est pas traduit. */
+const inLang = (x: Partial<Record<Locale, string>>, lang: Locale) => x[lang] || x.fr || "";
+
+/** Durée ISO 8601 (PT1M42S) pour les données structurées. */
+const isoDuration = (sec: number | null) => (sec == null ? undefined : `PT${Math.floor(sec / 60)}M${sec % 60}S`);
 
 /* ---------- Données dérivées ---------- */
 
@@ -246,31 +258,37 @@ export default async function ProductionSources({ params }: Params) {
   const s = sourceFile(slug);
   if (!p || !s) notFound();
   checkLabels(slug, s);
-  const d = t(lang);
+  // view : langue du contenu affiché. Un dossier non traduit est montré en français (avec ses intitulés),
+  // dans un conteneur lang="fr" ; la navigation et les liens restent dans la langue de la page.
+  const frenchOnly = !hasEnglish(p, s);
+  const view: Locale = frenchOnly ? "fr" : lang;
+  const frenchOnlyNotice = frenchOnly && lang !== "fr";
+  const ui = t(lang);
+  const d = t(view);
   const ds = d.sources;
   const brand = getBrand(p.brand);
   const duration = formatDuration(p.durationSec);
   const accent = brand ? `color-mix(in srgb, ${brand.color} 80%, #141B2D)` : "#3557d4";
   // Histoire suivante dans l'ordre chronologique (on revient à la première après la dernière).
-  const chrono = chronological().filter((x) => sourceFile(x.slug));
+  const chrono = chronological().filter((x) => isVisible(x) && sourceFile(x.slug));
   const nextP = chrono.length > 1 ? chrono[(chrono.findIndex((x) => x.slug === slug) + 1) % chrono.length] : null;
   const others = productions
-    .filter((x) => x.slug !== slug && x.slug !== nextP?.slug && sourceFile(x.slug))
+    .filter((x) => isVisible(x) && x.slug !== slug && x.slug !== nextP?.slug && sourceFile(x.slug))
     .slice(0, 3);
   // Sans vidéo, l'affiche devient une vignette sur téléphone : mention IA courte (charte : version courte sur les petites images).
   const poster = (
-    <Picture id={p.image} lang={lang} fill sizes="(min-width:1024px) 20rem, 16rem" priority shortCaption={!p.youtubeId} />
+    <Picture id={p.image} lang={view} fill sizes="(min-width:1024px) 20rem, 16rem" priority shortCaption={!p.youtubeId} />
   );
 
   const refs = s.references;
-  const established = buildSection(slug, s, "established", lang);
-  const debated = buildSection(slug, s, "debated", lang);
-  const legend = buildSection(slug, s, "legend", lang);
-  const simplifications = buildSection(slug, s, "simplifications", lang);
-  const openQuestions = buildSection(slug, s, "openQuestions", lang);
+  const established = buildSection(slug, s, "established", view);
+  const debated = buildSection(slug, s, "debated", view);
+  const legend = buildSection(slug, s, "legend", view);
+  const simplifications = buildSection(slug, s, "simplifications", view);
+  const openQuestions = buildSection(slug, s, "openQuestions", view);
   const readingRefs = s.reading ? [...resolveCites(slug, s, "reading", 1)[0]].sort((a, b) => a - b) : [];
   const readingItem: Item | null = s.reading
-    ? { anchor: SECTION_ID.reading, text: s.reading[lang], refs: readingRefs }
+    ? { anchor: SECTION_ID.reading, text: s.reading[view] ?? s.reading.fr, refs: readingRefs }
     : null;
 
   // Renvois inverses : pour chaque référence, les passages qui la citent.
@@ -301,20 +319,38 @@ export default async function ProductionSources({ params }: Params) {
   ].filter(Boolean) as { id: string; title: string; n: number }[];
 
   const url = `${SITE_URL}/${lang}/${routes.productions}/${slug}/`;
+  const thumb = ogImage(p.image, view);
+  const videoLd = p.youtubeId
+    ? {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "@id": `${url}#video`,
+        name: p.title[view],
+        description: p.summary[view],
+        thumbnailUrl: [thumb ? thumb.url : `https://i.ytimg.com/vi/${p.youtubeId}/hqdefault.jpg`],
+        ...(p.publishedAt ? { uploadDate: p.publishedAt } : {}),
+        ...(isoDuration(p.durationSec) ? { duration: isoDuration(p.durationSec) } : {}),
+        embedUrl: `https://www.youtube-nocookie.com/embed/${p.youtubeId}`,
+        url: `https://www.youtube.com/watch?v=${p.youtubeId}`,
+        inLanguage: "fr", // les vidéos VIRALL sont tournées en français, quelle que soit la langue de la page
+        publisher: { "@id": ORG_ID },
+      }
+    : null;
   const ld = {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": url,
     url,
-    name: `${p.title[lang]} · ${ds.kicker}`,
-    description: p.summary[lang],
-    inLanguage: lang,
+    name: `${p.title[view]} · ${ds.kicker}`,
+    description: p.summary[view],
+    inLanguage: view,
     dateModified: s.updated,
-    publisher: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": ORG_ID },
+    ...(videoLd ? { video: { "@id": videoLd["@id"] } } : {}),
     about: {
       "@type": "CreativeWork",
-      name: p.title[lang],
-      temporalCoverage: p.period[lang],
+      name: p.title[view],
+      temporalCoverage: p.period[view],
     },
     citation: refs.map((r) => ({
       "@type": "CreativeWork",
@@ -335,10 +371,22 @@ export default async function ProductionSources({ params }: Params) {
   return (
     <>
       <JsonLd data={ld} />
-      <ReadingProgress label={ds.progress} color={accent} />
-      <SourceLinks label={ds.backToPassage} />
+      {videoLd ? <JsonLd data={videoLd} /> : null}
+      <ReadingProgress label={ui.sources.progress} color={accent} />
+      <SourceLinks label={ui.sources.backToPassage} />
 
-      <header className="bg-blanc pt-28 lg:pt-36">
+      {frenchOnlyNotice ? (
+        <div className="bg-blanc pt-28 lg:pt-36">
+          <div className="wrap">
+            <p role="note" className="max-w-[44rem] border-l-2 border-encre pl-5 text-[0.98rem] font-semibold leading-relaxed text-encre">
+              This dossier is available in French only.
+            </p>
+          </div>
+        </div>
+      ) : null}
+
+      <div lang={frenchOnlyNotice ? "fr" : undefined}>
+      <header className={`bg-blanc ${frenchOnlyNotice ? "pt-8" : "pt-28 lg:pt-36"}`}>
         <div className="wrap">
           <nav aria-label={ds.kicker} className="flex flex-wrap items-center gap-2 text-[0.8125rem] text-ardoise">
             <Link href={href(lang, routes.productions)} className="text-link hover:text-encre">
@@ -357,14 +405,14 @@ export default async function ProductionSources({ params }: Params) {
               ) : null}
               <h1 className="display mt-2 text-[clamp(2.4rem,5.2vw,4.6rem)]">
                 <span className="line-mask">
-                  <span>{p.title[lang]}</span>
+                  <span>{p.title[view]}</span>
                 </span>
               </h1>
-              <p className="dek mt-6 max-w-[36rem] text-encre/85">{p.summary[lang]}</p>
+              <p className="dek mt-6 max-w-[36rem] text-encre/85">{p.summary[view]}</p>
               <dl className="mt-8 grid max-w-xl grid-cols-3 gap-6 border-t border-encre/15 pt-4 text-sm">
                 <div>
                   <dt className="text-ardoise">{d.productions.period}</dt>
-                  <dd className="mt-1 font-semibold">{p.period[lang]}</dd>
+                  <dd className="mt-1 font-semibold">{p.period[view]}</dd>
                 </div>
                 <div>
                   <dt className="text-ardoise">Format</dt>
@@ -399,7 +447,7 @@ export default async function ProductionSources({ params }: Params) {
                 {p.youtubeId ? (
                   <VideoFacade
                     youtubeId={p.youtubeId}
-                    title={p.title[lang]}
+                    title={p.title[view]}
                     label={d.productions.playVideo}
                     notice={d.productions.consentVideo}
                     poster={poster}
@@ -441,7 +489,7 @@ export default async function ProductionSources({ params }: Params) {
                   </>
                 ) : null}
                 <span aria-hidden> · </span>
-                <span className="whitespace-nowrap">{ds.updated} <time dateTime={s.updated}>{formatDate(lang, s.updated)}</time></span>
+                <span className="whitespace-nowrap">{ds.updated} <time dateTime={s.updated}>{formatDate(view, s.updated)}</time></span>
               </p>
             </div>
             <ul className="flex flex-col gap-1 lg:col-span-3 lg:items-end lg:justify-end">
@@ -575,8 +623,8 @@ export default async function ProductionSources({ params }: Params) {
                         </span>
                       </p>
                       <p className="display mt-3 text-[1.5rem] leading-[1.15]">{r.title}</p>
-                      <RefMeta r={{ ...r, year: undefined }} lang={lang} />
-                      {r.note ? <p className="serif mt-4 text-[1.1rem] leading-[1.5] text-encre/85">{r.note[lang]}</p> : null}
+                      <RefMeta r={{ ...r, year: undefined }} lang={view} />
+                      {r.note ? <p className="serif mt-4 text-[1.1rem] leading-[1.5] text-encre/85">{r.note[view]}</p> : null}
                       <div className="mt-auto pt-2">
                         <Backlinks links={back[i]} ds={ds} />
                         <ConsultLink r={r} ds={ds} strong />
@@ -602,15 +650,15 @@ export default async function ProductionSources({ params }: Params) {
                     <p className="serif mt-1 text-[1.18rem] font-semibold leading-snug text-encre">
                       {r.url ? (
                         <a href={r.url} target="_blank" rel="noopener" className="text-link">
-                          {quote(lang, r.title)}
+                          {quote(view, r.title)}
                           <span className="sr-only"> ({ds.newTab})</span>
                         </a>
                       ) : (
-                        quote(lang, r.title)
+                        quote(view, r.title)
                       )}
                     </p>
-                    <RefMeta r={r} lang={lang} />
-                    {r.note ? <p className="serif mt-2.5 text-[1.05rem] leading-[1.5] text-encre/80">{r.note[lang]}</p> : null}
+                    <RefMeta r={r} lang={view} />
+                    {r.note ? <p className="serif mt-2.5 text-[1.05rem] leading-[1.5] text-encre/80">{r.note[view]}</p> : null}
                     <Backlinks links={back[i]} ds={ds} />
                     {r.url ? (
                       <p className="mt-1 flex flex-wrap items-center gap-x-3 text-sm text-ardoise">
@@ -620,7 +668,7 @@ export default async function ProductionSources({ params }: Params) {
                         </a>
                         {r.accessed ? (
                           <span>
-                            {ds.accessed} {formatDate(lang, r.accessed)}
+                            {ds.accessed} {formatDate(view, r.accessed)}
                           </span>
                         ) : null}
                       </p>
@@ -644,7 +692,7 @@ export default async function ProductionSources({ params }: Params) {
                 <h3 className="rubric text-encre">{ds.errorTitle}</h3>
                 <p className="mt-2 text-[0.95rem] leading-relaxed text-ardoise">{ds.errorText}</p>
                 <a
-                  href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`${ds.kicker} : ${p.title[lang]}`)}`}
+                  href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`${ds.kicker} : ${p.title[view]}`)}`}
                   className="text-link mt-2 inline-flex min-h-11 items-center text-sm font-semibold"
                 >
                   {CONTACT_EMAIL}
@@ -654,26 +702,27 @@ export default async function ProductionSources({ params }: Params) {
           </div>
         </div>
       </section>
+      </div>
 
       {nextP ? (
-        <section aria-label={ds.next} className="border-t border-encre/15 bg-blanc">
+        <section aria-label={ui.sources.next} className="border-t border-encre/15 bg-blanc">
           <Link href={href(lang, `${routes.productions}/${nextP.slug}`)} className="next-story group block">
             <div className="wrap grid items-center gap-8 py-16 sm:grid-cols-[minmax(0,1fr)_auto] lg:py-24">
               <div>
                 <p className="kicker text-ardoise">
-                  {ds.next} · {productionYear(nextP)}
+                  {ui.sources.next} · {productionYear(nextP)}
                 </p>
                 <p className="display mt-5 text-[clamp(2.2rem,5vw,4.6rem)]">
-                  {nextP.title[lang].split(" ").slice(0, -1).join(" ")}{" "}
+                  {inLang(nextP.title, lang).split(" ").slice(0, -1).join(" ")}{" "}
                   <span className="whitespace-nowrap">
-                    {nextP.title[lang].split(" ").at(-1)}
+                    {inLang(nextP.title, lang).split(" ").at(-1)}
                     {" "}
                     <span aria-hidden className="btn-arrow inline-block">
                       →
                     </span>
                   </span>
                 </p>
-                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ardoise">{nextP.summary[lang]}</p>
+                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ardoise">{inLang(nextP.summary, lang)}</p>
               </div>
               <div className="grain relative hidden aspect-[3/4] w-48 overflow-hidden rounded-[2px] bg-encre-2 sm:block lg:w-60">
                 <Picture id={nextP.image} lang={lang} fill sizes="15rem" shortCaption imgClassName="next-story-img" />
@@ -686,7 +735,7 @@ export default async function ProductionSources({ params }: Params) {
       {others.length ? (
         <section className="dark-zone bg-encre py-20 text-blanc lg:py-28">
           <div className="wrap">
-            <h2 className="display text-[clamp(2rem,4vw,3.2rem)]">{ds.others}</h2>
+            <h2 className="display text-[clamp(2rem,4vw,3.2rem)]">{ui.sources.others}</h2>
             <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
               {others.map((o, i) => (
                 <ProductionCard key={o.slug} p={o} lang={lang} delay={i * 90} />

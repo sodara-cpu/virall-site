@@ -56,16 +56,16 @@ export const brands: Brand[] = [
       en: ["Forgotten trials and affairs", "Treaties, diplomacy and misunderstandings", "Empires and resistance", "Ordinary lives in the face of history"],
     },
     formats: {
-      fr: ["Épisodes de 6 minutes sur YouTube", "Récits verticaux de moins de 3 minutes", "Sources citées pour chaque récit"],
-      en: ["Six-minute episodes on YouTube", "Vertical stories under three minutes", "Sources cited for every story"],
+      fr: ["Épisodes longs sur YouTube", "Récits verticaux de moins de 3 minutes", "Sources citées pour chaque récit"],
+      en: ["Long-form episodes on YouTube", "Vertical stories under three minutes", "Sources cited for every story"],
     },
     collaboration: {
       fr: "Musées, éditeurs, institutions culturelles et marques qui partagent le goût de l'histoire : parrainage d'épisodes, séries thématiques, récits sur mesure.",
       en: "Museums, publishers, cultural institutions and brands with a taste for history: episode sponsorship, themed series and bespoke stories.",
     },
     image: "epoques_rome",
-    gallery: ["prod_formose_concile", "prod_bastille_fumee", "epoques_scriptorium", "prod_bastille_cellule"],
-    video: "epoques_bastille_foule",
+    // Plans d'épisodes publiés. Pas d'extrait vidéo : le seul disponible (public/video) vient d'une production abandonnée.
+    gallery: ["prod_formose_concile", "prod_cherbourg_chaines", "prod_vingre_jugement", "prod_formose_procession"],
     socials: [
       { platform: "YouTube", url: "https://www.youtube.com/@VirallEpoques", handle: "@VirallEpoques" },
       { platform: "TikTok", url: "https://www.tiktok.com/@virall.epoques", handle: "@virall.epoques" },

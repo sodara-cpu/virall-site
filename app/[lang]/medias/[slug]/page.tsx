@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { brands, getBrand } from "@/content/brands";
 import { href, locales, routes, t, type Locale } from "@/content/i18n";
-import { productions } from "@/content/productions";
+import { isVisible, productions, sortForDisplay } from "@/content/productions";
 import { Picture } from "@/components/picture";
 import { ProductionCard } from "@/components/production-card";
 import { Reel } from "@/components/marks";
@@ -29,7 +29,7 @@ export default async function BrandPage({ params }: { params: Promise<{ lang: Lo
   const b = getBrand(slug);
   if (!b) notFound();
   const d = t(lang);
-  const list = productions.filter((p) => p.brand === b.slug);
+  const list = productions.filter((p) => p.brand === b.slug && isVisible(p)).sort(sortForDisplay);
   const others = brands.filter((x) => x.slug !== b.slug);
   const stats = [
     { v: b.stats.followers, l: d.numbers.followers },
@@ -50,7 +50,9 @@ export default async function BrandPage({ params }: { params: Promise<{ lang: Lo
           <Link href={href(lang, routes.media)} className="kicker link-underline text-blanc/75">
             ← {d.media.title}
           </Link>
-          <img src={asset(b.logoOnDark)} alt={`VIRALL ${b.name}`} width={792} height={300} className="mt-8 h-20 w-auto lg:h-28" />
+          <h1 className="mt-8">
+            <img src={asset(b.logoOnDark)} alt={`VIRALL ${b.name}`} width={792} height={300} className="h-20 w-auto lg:h-28" />
+          </h1>
           <div className="mt-8 grid gap-6 lg:grid-cols-12 lg:items-end">
             <p className="dek italic text-[clamp(1.6rem,2.8vw,2.4rem)] leading-tight lg:col-span-8">{b.tagline[lang]}</p>
             <p className="lg:col-span-4 lg:text-right">

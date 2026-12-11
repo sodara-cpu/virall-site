@@ -1,5 +1,5 @@
 import { brands } from "@/content/brands";
-import { productions } from "@/content/productions";
+import { isVisible, productions, publishedCount } from "@/content/productions";
 import { t, type Locale } from "@/content/i18n";
 
 /** Chiffres réels uniquement. Un indicateur sans valeur n'est pas affiché. */
@@ -10,12 +10,15 @@ export function Numbers({ lang }: { lang: Locale }) {
     const vals = brands.map((b) => b.stats[k]).filter((v): v is number => typeof v === "number");
     return vals.length ? vals.reduce((a, b) => a + b, 0) : null;
   };
-  const fmt = new Intl.NumberFormat(lang === "fr" ? "fr-FR" : "en-GB", { notation: "compact", maximumFractionDigits: 1 });
+  const locale = lang === "fr" ? "fr-FR" : "en-GB";
+  const fmt = new Intl.NumberFormat(locale, { notation: "compact", maximumFractionDigits: 1 });
+  // Date de génération du site (export statique) : les chiffres sont ceux du jour du build.
+  const builtOn = new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" }).format(new Date());
   const items = [
     { value: brands.length, label: d.numbers.brands },
     { value: brands.filter((b) => b.status === "launch").length, label: d.numbers.activeBrands },
-    { value: productions.filter((p) => p.status === "published").length, label: d.numbers.published },
-    { value: productions.filter((p) => p.status === "soon").length, label: d.numbers.productions },
+    { value: publishedCount(), label: d.numbers.published },
+    { value: productions.filter((p) => isVisible(p) && p.status === "soon").length, label: d.numbers.productions },
     { value: platforms.size, label: d.numbers.platforms },
     { value: sum("followers"), label: d.numbers.followers },
     { value: sum("views"), label: d.numbers.views },
@@ -38,7 +41,7 @@ export function Numbers({ lang }: { lang: Locale }) {
             ))}
           </dl>
           <p className="text-sm text-ardoise lg:col-span-9 lg:col-start-4">
-            {d.home.numbersNote} <span>({d.common.asOf} 24/11/2026)</span>
+            {d.home.numbersNote} <span>({d.common.asOf} {builtOn})</span>
           </p>
         </div>
       </div>

@@ -4,6 +4,9 @@
 // toujours : une production déjà présente à la main n'est jamais remplacée.
 // Un dossier généré est toujours en statut « review » : il passe en « verified » après relecture humaine,
 // en recopiant l'entrée dans content/sources.ts.
+// Langues : l'anglais n'est jamais fabriqué à partir du français. Un champ sans traduction reste absent
+// (clé « en » omise) et la production comme son dossier portent alors « enMissing: true » ; le site affiche
+// le dossier en français, signale qu'il n'existe qu'en français et le retire de l'index pour l'anglais.
 import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
@@ -21,7 +24,68 @@ const racine = iR >= 0 ? args[iR + 1] : exp.racine || path.dirname(fichier);
 
 const manuels = new Set([...fs.readFileSync("content/productions.ts", "utf8").matchAll(/\n    slug: "([^"]+)"/g)].map((m) => m[1]));
 const today = new Date().toISOString().slice(0, 10);
-const deux = (o, def = "") => ({ fr: o?.fr || def, en: o?.en || o?.fr || def });
+const cible = "content/productions.auto.json";
+let avant = null; // fichier précédent : sert à garder les dates quand rien n'a changé
+try { avant = JSON.parse(fs.readFileSync(cible, "utf8")); } catch {}
+
+// Textes visibles : on retire les notes internes de travail et les tirets cadratins.
+const NOTE_INTERNE = /le script dit|\bscript\s*:|à vérifier|à confirmer|\bTODO\b|\bFIXME\b/i;
+const propre = (v) => {
+  if (typeof v !== "string") return "";
+  let t = v.replace(/\s*\([^()]*\)/g, (m) => (NOTE_INTERNE.test(m) ? "" : m)); // parenthèse de travail
+  if (NOTE_INTERNE.test(t)) t = t.split(/\s*;\s*/).filter((x) => x && !NOTE_INTERNE.test(x)).join(" ; "); // membre de phrase de travail
+  t = t.replace(/\s*—\s*/g, ", ").replace(/,(\s*,)+/g, ",").replace(/\s{2,}/g, " ").trim();
+  return t.replace(/^[,;]\s*|\s*[,;]$/g, "").trim();
+};
+/** Texte bilingue : l'anglais n'est repris que s'il existe vraiment (jamais recopié du français). */
+const deux = (o, def = "") => {
+  const fr = propre(o?.fr) || def;
+  const en = propre(o?.en);
+  return en ? { fr, en } : { fr };
+};
+/** Phrase complète : majuscule initiale, ponctuation finale. */
+const phrase = (v) => {
+  let t = (v || "").trim().replace(/\s*[;,:]$/, "");
+  if (!t) return "";
+  t = t.replace(/^(«\s*)?(\p{Ll})/u, (m, g, c) => (g || "") + c.toUpperCase());
+  return /[.!?…]\s*»?$/.test(t) ? t : `${t}.`;
+};
+// « Notre lecture » : seulement les vraies interprétations (la remarque du registre la présente comme une lecture,
+// une leçon ou une conclusion du récit). Les simples formulations de script et les faits ne sont pas repris.
+const LECTURE_OUI = /lecture|leçon|interprétation|conclusion|opinion|sens de son/i;
+const LECTURE_NON = /^\s*(formulation|formule de récit|ouverture|définition|dit\b)/i;
+/** Références : fragments recollés (l'export coupe parfois un titre sur ses virgules), URL reprise si fournie. */
+const references = (liste) => {
+  const res = [];
+  const vus = new Set();
+  const ajoute = (brut) => {
+    let titre = "";
+    let url = "";
+    if (brut && typeof brut === "object") {
+      titre = String(brut.titre ?? brut.title ?? brut.texte ?? "");
+      url = String(brut.url ?? brut.lien ?? "");
+    } else {
+      titre = String(brut ?? "");
+      url = (titre.match(/https?:\/\/[^\s)»,;]+/) || [""])[0];
+      if (url) titre = titre.replace(url, "").replace(/\(\s*\)|<\s*>/g, "");
+    }
+    url = /^https?:\/\/[^\s]+$/.test(url) ? url.replace(/[.,]$/, "") : "";
+    titre = propre(titre).replace(/\s*[:,]$/, "") || url;
+    if (!titre || vus.has(titre)) return;
+    vus.add(titre);
+    res.push({ kind: genre(titre), title: titre, ...(url && { url }) });
+  };
+  const ouvre = (x) => (x.match(/\(/g) || []).length - (x.match(/\)/g) || []).length;
+  let tampon = null;
+  for (const brut of liste || []) {
+    if (typeof brut !== "string") { if (tampon) ajoute(tampon); tampon = null; ajoute(brut); continue; }
+    if (tampon != null) { ajoute(`${tampon}, ${brut}`); tampon = null; continue; } // un seul recollage
+    if (ouvre(brut) > 0) { tampon = brut; continue; }
+    ajoute(brut);
+  }
+  if (tampon) ajoute(tampon);
+  return res;
+};
 const genre = (s) =>
   /wikip|britannica|encyclop|larousse/i.test(s) ? "encyclopedie"
   : /rapport|lettre|arrêt|journal des marches|archives|hansard|traité|compte rendu|proposition de loi|journal officiel/i.test(s) ? "primaire"
@@ -35,7 +99,6 @@ const vus = new Set();
 for (const p of exp.productions) {
   if (!/^[a-z0-9-]+$/.test(p.slug || "")) { console.warn(`Ignoré (slug invalide) : ${p.id}`); continue; }
   if (manuels.has(p.slug) || vus.has(p.slug)) continue; // le manuel prime ; un slug une seule fois
-  vus.add(p.slug);
   const titre = deux(p.titre, p.id);
   const cle = (i) => `auto_${p.slug.replace(/-/g, "_")}_${i + 1}`;
   const images = (p.images || []).slice(0, 2);
@@ -49,31 +112,58 @@ for (const p of exp.productions) {
       nouvellesImages++;
     }
     out.images[k] = {
-      alt: { fr: `Reconstitution de la production « ${titre.fr} »`, en: `Reconstruction from the production "${titre.en}"` },
+      alt: { fr: `Reconstitution de la production « ${titre.fr} »`, en: `Reconstruction from the production "${titre.en ?? titre.fr}"` },
       source: "production", provenance: `Extrait des productions VIRALL Époques (${p.slug})`, licence: "Propriété de VIRALL", ai: true, reconstitution: true,
     };
   }
   const image = out.images[cle(0)] ? cle(0) : null;
   if (!image) { console.warn(`Ignoré (aucune image) : ${p.slug}`); continue; }
+  vus.add(p.slug); // après le test d'image : une production sans image ne fait pas perdre la suivante du même slug
+
+  // Affirmations par statut. Traduction anglaise reprise seulement si l'export la fournit (champ en ou texte_en).
+  const par = (st) =>
+    (p.affirmations || [])
+      .filter((a) => a.statut === st)
+      .map((a) => ({ fr: propre(a.texte), en: propre(a.en ?? a.texte_en) }))
+      .filter((x) => x.fr);
+  const bloc = (st) => {
+    const l = par(st);
+    if (!l.length) return undefined;
+    return l.every((x) => x.en) ? { fr: l.map((x) => x.fr), en: l.map((x) => x.en) } : { fr: l.map((x) => x.fr) };
+  };
+  const lectures = (p.affirmations || [])
+    .filter((a) => a.statut === "interpretation" && LECTURE_OUI.test(a.remarque || "") && !LECTURE_NON.test(a.remarque || ""))
+    .map((a) => ({ fr: phrase(propre(a.texte)), en: phrase(propre(a.en ?? a.texte_en)) }))
+    .filter((x) => x.fr);
+  const reading = lectures.length
+    ? { fr: lectures.map((x) => x.fr).join(" "), ...(lectures.every((x) => x.en) && { en: lectures.map((x) => x.en).join(" ") }) }
+    : undefined;
+  const established = bloc("etabli") ?? { fr: [], en: [] };
+  const rubriques = { established, debated: bloc("debattu"), legend: bloc("legende"), simplifications: bloc("simplification"), reading, openQuestions: bloc("question") };
+  const summary = deux(p.resume);
+  const enMissing = !titre.en || !summary.en || Object.values(rubriques).some((r) => r && !r.en);
+  // Période : reprise en anglais seulement si elle ne contient que des chiffres (sinon elle attend une traduction).
+  const periode = propre(p.periode);
+  const period = /^[\d\s–-]*$/.test(periode) ? { fr: periode, en: periode } : { fr: periode };
+
   out.productions.push({
-    slug: p.slug, brand: "epoques", title: titre, summary: deux(p.resume),
-    period: deux({ fr: p.periode }), category: { fr: "Histoire", en: "History" },
+    slug: p.slug, brand: "epoques", title: titre, summary,
+    period, category: { fr: "Histoire", en: "History" },
     format: p.format === "episode" ? "episode" : "vertical", durationSec: p.duree_secondes ?? null,
     status: "soon", publishedAt: null, image, links: [],
+    ...(enMissing && { enMissing: true }),
   });
-  const par = (st) => (p.affirmations || []).filter((a) => a.statut === st).map((a) => a.texte);
-  const bloc = (st) => { const l = par(st); return l.length ? { fr: l, en: l } : undefined; };
-  const lecture = par("interpretation");
-  out.sources[p.slug] = {
+  const entree = {
     status: "review", updated: today,
-    established: { fr: par("etabli"), en: par("etabli") },
-    ...(bloc("debattu") && { debated: bloc("debattu") }),
-    ...(bloc("legende") && { legend: bloc("legende") }),
-    ...(bloc("simplification") && { simplifications: bloc("simplification") }),
-    ...(lecture.length && { reading: { fr: lecture.join(" "), en: lecture.join(" ") } }),
-    ...(bloc("question") && { openQuestions: bloc("question") }),
-    references: [...new Set(p.sources || [])].slice(0, 20).map((s) => ({ kind: genre(s), title: s })),
+    ...(enMissing && { enMissing: true }),
+    ...Object.fromEntries(Object.entries(rubriques).filter(([, v]) => v)),
+    references: references(p.sources),
   };
+  // La date « updated » ne change que si le contenu du dossier a changé.
+  const ancien = avant?.sources?.[p.slug];
+  const sansMaj = (o) => JSON.stringify({ ...o, updated: null });
+  if (ancien?.updated && sansMaj(ancien) === sansMaj(entree)) entree.updated = ancien.updated;
+  out.sources[p.slug] = entree;
 }
 
 // Vidéos publiées (registre publication/publications.json de VIRALL_n8n) : date, liens des plateformes et
@@ -96,10 +186,7 @@ for (const [slug, v] of Object.entries(exp.publications || {})) {
 }
 
 // La date de génération ne change le fichier que si le contenu change (sinon un commit et un déploiement chaque nuit pour rien).
-const cible = "content/productions.auto.json";
 const sansDate = (o) => JSON.stringify({ ...o, genere_le: null });
-let avant = null;
-try { avant = JSON.parse(fs.readFileSync(cible, "utf8")); } catch {}
 if (avant && sansDate(avant) === sansDate(out)) out.genere_le = avant.genere_le;
 fs.writeFileSync(cible, JSON.stringify(out, null, 1) + "\n");
 console.log(`Synchronisation : ${out.productions.length} production(s) ajoutée(s) automatiquement, ${Object.keys(out.publications).length} vidéo(s) publiée(s), ${nouvellesImages} image(s) nouvelle(s). Lancer ensuite npm run images.`);

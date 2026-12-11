@@ -1,6 +1,8 @@
 // Catalogue des productions VIRALL. Une entrée par vidéo réelle.
 // status "soon" : vidéo produite ou en production, pas encore publiée (aucun lien de plateforme).
 // Quand une vidéo est publiée : passer status à "published", renseigner publishedAt et links.
+// status "withdrawn" : production abandonnée ou retirée. Elle reste dans ce fichier pour mémoire
+// mais n'apparaît plus nulle part sur le site (filtrer avec isVisible).
 
 import type { Locale } from "./i18n";
 import auto from "./productions.auto.json";
@@ -15,13 +17,15 @@ export type Production = {
   format: "vertical" | "episode";
   /** Durée finale en secondes ; null tant que le montage n'est pas définitif. */
   durationSec: number | null;
-  status: "soon" | "published";
+  status: "soon" | "published" | "withdrawn";
   publishedAt: string | null;
   image: string; // clé du registre content/images.ts
   links: { platform: "YouTube" | "TikTok" | "Instagram" | "Facebook" | "Threads" | "X"; url: string }[];
   youtubeId?: string; // pour le lecteur intégré, après publication
   /** Année de l'événement central, pour la frise chronologique. */
   year?: number;
+  /** Pas de traduction anglaise : la page anglaise affiche le français, en noindex. */
+  enMissing?: boolean;
 };
 
 const manual: Production[] = [
@@ -62,7 +66,7 @@ const manual: Production[] = [
     category: { fr: "Révolutions", en: "Revolutions" },
     format: "vertical",
     durationSec: 165,
-    status: "soon",
+    status: "withdrawn", // abandonnée le 02/12/2026
     publishedAt: null,
     image: "prod_bastille_tours",
     links: [],
@@ -104,7 +108,7 @@ const manual: Production[] = [
     category: { fr: "Diplomatie", en: "Diplomacy" },
     format: "vertical",
     durationSec: 93,
-    status: "soon",
+    status: "withdrawn", // retirée le 28/11/2026
     publishedAt: null,
     image: "prod_tewodros_shamma",
     links: [],
@@ -163,21 +167,53 @@ type Publication = { publishedAt: string; links: Production["links"]; youtubeId?
 const published = ((auto as { publications?: Record<string, Publication> }).publications ?? {}) as Record<string, Publication>;
 const withPublication = (p: Production): Production => {
   const pub = published[p.slug];
-  if (!pub) return p;
+  if (!pub || p.status === "withdrawn") return p;
   const links = [...pub.links, ...p.links.filter((l) => !pub.links.some((x) => x.platform === l.platform))];
   return { ...p, status: "published", publishedAt: pub.publishedAt, links, youtubeId: pub.youtubeId ?? p.youtubeId };
 };
 
+// Les productions automatiques sans anglais gardent enMissing ; l'affichage retombe sur le français.
+const fr2 = (r: Partial<Record<Locale, string>> | undefined): Record<Locale, string> => ({ fr: r?.fr ?? "", en: r?.en ?? r?.fr ?? "" });
+function withEnglishFallback(p: Production): Production {
+  return { ...p, title: fr2(p.title), summary: fr2(p.summary), period: fr2(p.period), category: fr2(p.category) };
+}
+
 export const productions: Production[] = [
   ...manual,
-  ...(auto.productions as Production[]).filter((p) => !manualSlugs.has(p.slug)),
+  ...(auto.productions as unknown as Production[]).filter((p) => !manualSlugs.has(p.slug)).map(withEnglishFallback),
 ].map(withPublication);
+
+/** Une production retirée ou abandonnée n'apparaît nulle part sur le site. */
+export const isVisible = (p: Production) => p.status !== "withdrawn";
+
+const statusRank = (p: Production) => (p.status === "published" ? 0 : p.status === "soon" ? 1 : 2);
+
+/**
+ * Ordre d'affichage : vidéos publiées d'abord, de la plus récente à la plus ancienne, puis les vidéos « Bientôt ».
+ * Tri stable : à rang égal, l'ordre du catalogue est conservé.
+ */
+export const sortForDisplay = (a: Production, b: Production) =>
+  statusRank(a) - statusRank(b) ||
+  (a.status === "published" && b.status === "published" ? (b.publishedAt ?? "").localeCompare(a.publishedAt ?? "") : 0);
+
+/** Productions visibles, dans l'ordre d'affichage. */
+export const visibleProductions = () => productions.filter(isVisible).sort(sortForDisplay);
+
+/**
+ * Nombre de vidéos réellement publiées : registre des publications (y compris une vidéo publiée
+ * qui n'a pas encore de fiche) et productions marquées publiées, hors productions retirées.
+ */
+export const publishedCount = () => {
+  const hidden = new Set(productions.filter((p) => !isVisible(p)).map((p) => p.slug));
+  const slugs = new Set([...Object.keys(published), ...productions.filter((p) => p.status === "published").map((p) => p.slug)]);
+  return [...slugs].filter((slug) => !hidden.has(slug)).length;
+};
 
 /** Année de la frise : champ year, sinon première année de la période. */
 export const productionYear = (p: Production) => p.year ?? Number((p.period.fr.match(/\d{3,4}/) || ["0"])[0]);
 
-/** Productions dans l'ordre chronologique de leur histoire. */
-export const chronological = () => [...productions].sort((a, b) => productionYear(a) - productionYear(b));
+/** Productions visibles dans l'ordre chronologique de leur histoire. */
+export const chronological = () => productions.filter(isVisible).sort((a, b) => productionYear(a) - productionYear(b));
 
 export const formatDuration = (s: number | null) =>
   s == null ? null : `${Math.floor(s / 60)} min ${String(s % 60).padStart(2, "0")}`;

@@ -25,15 +25,15 @@ export const quiz: QuizItem[] = [
     },
   },
   {
-    slug: "bastille",
+    slug: "vingre-1914",
     answer: "myth",
     statement: {
-      fr: "Le 14 juillet 1789, la foule attaque la Bastille d'abord pour libérer ses nombreux prisonniers.",
-      en: "On 14 July 1789, the crowd attacked the Bastille first of all to free its many prisoners.",
+      fr: "À Vingré, en 1914, seuls les six soldats fusillés avaient été traduits devant le conseil de guerre.",
+      en: "At Vingré in 1914, only the six soldiers who were shot had been brought before the court martial.",
     },
     explanation: {
-      fr: "Elle venait chercher la poudre : la forteresse ne comptait ce jour-là que sept prisonniers.",
-      en: "It came for the gunpowder: that day the fortress held only seven prisoners.",
+      fr: "Vingt-quatre hommes, qui s'étaient repliés ensemble, passent devant le conseil de guerre. Six sont condamnés à mort.",
+      en: "Twenty-four men, who had fallen back together, came before the court martial. Six were sentenced to death.",
     },
   },
   {
@@ -46,18 +46,6 @@ export const quiz: QuizItem[] = [
     explanation: {
       fr: "L'article 246 vise le crâne du sultan Mkwawa, chef des Hehe, dans le même article qu'un Coran ancien.",
       en: "Article 246 names the skull of Sultan Mkwawa, leader of the Hehe, in the same article as an ancient Koran.",
-    },
-  },
-  {
-    slug: "tewodros",
-    answer: "myth",
-    statement: {
-      fr: "La reine Victoria a répondu en 1863 à la lettre de l'empereur Tewodros II.",
-      en: "Queen Victoria replied in 1863 to Emperor Tewodros II's letter.",
-    },
-    explanation: {
-      fr: "La lettre arrive à Londres en février 1863 et reste sans réponse. Cinq ans plus tard, une armée débarque.",
-      en: "The letter reached London in February 1863 and went unanswered. Five years later, an army landed.",
     },
   },
   {
@@ -85,27 +73,27 @@ export const quiz: QuizItem[] = [
     },
   },
   {
-    slug: "tewodros",
-    answer: "true",
+    slug: "cherbourg-1864",
+    answer: "myth",
     statement: {
-      fr: "L'armée britannique envoyée en Éthiopie en 1868 emmenait des éléphants.",
-      en: "The British army sent to Ethiopia in 1868 brought elephants with it.",
+      fr: "L'Alabama, le croiseur confédéré coulé devant Cherbourg en 1864, avait été construit aux États-Unis.",
+      en: "The Alabama, the Confederate cruiser sunk off Cherbourg in 1864, had been built in the United States.",
     },
     explanation: {
-      fr: "Quarante-quatre éléphants portaient l'artillerie lourde, sur environ 640 km de montagnes.",
-      en: "Forty-four elephants carried the heavy artillery across some 640 km of mountains.",
+      fr: "Il avait été construit en Angleterre, au chantier Laird de Birkenhead, en 1862.",
+      en: "It had been built in England, at the Laird yard in Birkenhead, in 1862.",
     },
   },
   {
     slug: "vingre-1914",
-    answer: "myth",
+    answer: "true",
     statement: {
-      fr: "Les six fusillés de Vingré, en 1914, avaient déserté vers les lignes ennemies.",
-      en: "The six men shot at Vingré in 1914 had deserted to the enemy lines.",
+      fr: "En 1921, la Cour de cassation a innocenté les six soldats fusillés à Vingré.",
+      en: "In 1921, France's Court of Cassation cleared the six soldiers shot at Vingré.",
     },
     explanation: {
-      fr: "Ils avaient reculé vers une tranchée en arrière, puis regagné leur poste peu après.",
-      en: "They had fallen back to a trench in the rear, then returned to their post shortly afterwards.",
+      fr: "Le 29 janvier 1921, elle annule le jugement et « décharge leur mémoire ». Six ans trop tard.",
+      en: "On 29 January 1921, it quashed the verdict and \"cleared their memory\". Six years too late.",
     },
   },
   {
@@ -122,14 +110,26 @@ export const quiz: QuizItem[] = [
   },
   {
     slug: "vingre-1914",
-    answer: "true",
+    answer: "myth",
     statement: {
-      fr: "En 1921, la Cour de cassation a innocenté les six soldats fusillés à Vingré.",
-      en: "In 1921, France's Court of Cassation cleared the six soldiers shot at Vingré.",
+      fr: "Les six fusillés de Vingré, en 1914, avaient déserté vers les lignes ennemies.",
+      en: "The six men shot at Vingré in 1914 had deserted to the enemy lines.",
     },
     explanation: {
-      fr: "Le 29 janvier 1921, elle annule le jugement et « décharge leur mémoire ». Six ans trop tard.",
-      en: "On 29 January 1921, it quashed the verdict and \"cleared their memory\". Six years too late.",
+      fr: "Ils avaient reculé vers une tranchée en arrière, puis regagné leur poste peu après.",
+      en: "They had fallen back to a trench in the rear, then returned to their post shortly afterwards.",
+    },
+  },
+  {
+    slug: "cherbourg-1864",
+    answer: "true",
+    statement: {
+      fr: "En 1872, un tribunal d'arbitrage réuni à Genève a condamné la Grande-Bretagne à payer 15,5 millions de dollars aux États-Unis.",
+      en: "In 1872, an arbitration tribunal sitting in Geneva ordered Britain to pay the United States 15.5 million dollars.",
+    },
+    explanation: {
+      fr: "Washington réclamait réparation pour l'Alabama, construit en Angleterre, et pour d'autres croiseurs confédérés.",
+      en: "Washington had demanded compensation for the Alabama, built in England, and for other Confederate cruisers.",
     },
   },
 ];

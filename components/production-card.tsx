@@ -37,6 +37,7 @@ export function ProductionCard({
             sizes={lead ? "(min-width: 1024px) 45vw, 90vw" : "(min-width: 1024px) 22vw, (min-width: 640px) 45vw, 80vw"}
             imgClassName="transition-transform duration-[1600ms] ease-[var(--ease-cine)] group-hover:scale-[1.035]"
             shortCaption
+            decorative
           />
         </div>
         <p className="kicker mt-5 opacity-75">

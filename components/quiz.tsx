@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 
 export type QuizQuestion = {
   statement: string;
@@ -30,7 +30,7 @@ export type QuizTexts = {
 };
 
 /** Jeu « Vrai ou légende ? » : une affirmation à la fois, réponse expliquée, score final. */
-export function Quiz({ questions, tx }: { questions: QuizQuestion[]; tx: QuizTexts }) {
+export function Quiz({ questions, tx, heading }: { questions: QuizQuestion[]; tx: QuizTexts; /** Titre de section lu par les lecteurs d'écran. */ heading?: string }) {
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<"true" | "myth" | null>(null);
   const [score, setScore] = useState(0);
@@ -38,6 +38,9 @@ export function Quiz({ questions, tx }: { questions: QuizQuestion[]; tx: QuizTex
   const focusRef = useRef<HTMLDivElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
   const started = useRef(false);
+  const uid = useId();
+  const statementId = `${uid}-enonce`;
+  const scoreId = `${uid}-score`;
 
   // Le focus suit la question pour les lecteurs d'écran et le clavier (pas au premier affichage).
   useEffect(() => {
@@ -53,9 +56,11 @@ export function Quiz({ questions, tx }: { questions: QuizQuestion[]; tx: QuizTex
     if (picked) nextRef.current?.focus({ preventScroll: true });
   }, [picked]);
 
-  const q = questions[i];
   const total = questions.length;
+  if (!total) return null;
+  const q = questions[Math.min(i, total - 1)];
   const ok = picked != null && picked === q.answer;
+  const sectionTitle = <h2 className="sr-only">{heading ?? (tx.of === "of" ? "The game" : "Le jeu")}</h2>;
 
   const choose = (a: "true" | "myth") => {
     if (picked) return;
@@ -77,14 +82,16 @@ export function Quiz({ questions, tx }: { questions: QuizQuestion[]; tx: QuizTex
   };
 
   if (done) {
-    const ratio = score / total;
+    const ratio = total ? score / total : 0;
     const line = tx.scoreLines[ratio === 1 ? 3 : ratio >= 0.7 ? 2 : ratio >= 0.4 ? 1 : 0];
     return (
-      <div ref={focusRef} tabIndex={-1} className="quiz-card outline-none" aria-live="polite">
-        <p className="kicker text-ardoise">{tx.scoreTitle}</p>
+      <>
+      {sectionTitle}
+      <div ref={focusRef} tabIndex={-1} className="quiz-card outline-none" aria-live="polite" aria-labelledby={scoreId}>
+        <p id={scoreId} className="kicker text-ardoise">{tx.scoreTitle}</p>
         <p className="display mt-4 text-[clamp(4rem,12vw,8rem)] leading-none">
           {score}
-          <span className="text-ardoise-clair">/{total}</span>
+          <span className="text-ardoise">/{total}</span>
         </p>
         <div className="mt-6 flex gap-1.5" aria-hidden>
           {questions.map((_, k) => (
@@ -97,11 +104,14 @@ export function Quiz({ questions, tx }: { questions: QuizQuestion[]; tx: QuizTex
           <span aria-hidden className="btn-arrow">↻</span>
         </button>
       </div>
+      </>
     );
   }
 
   return (
-    <div ref={focusRef} tabIndex={-1} className="quiz-card outline-none">
+    <>
+    {sectionTitle}
+    <div ref={focusRef} tabIndex={-1} className="quiz-card outline-none" aria-labelledby={statementId}>
       <div className="flex items-center justify-between gap-4">
         <p className="kicker text-ardoise">
           {tx.question} {i + 1} {tx.of} {total}
@@ -116,7 +126,7 @@ export function Quiz({ questions, tx }: { questions: QuizQuestion[]; tx: QuizTex
         ))}
       </div>
 
-      <p key={i} className="quiz-statement display mt-10 text-[clamp(1.7rem,3.4vw,2.8rem)] leading-[1.08]">
+      <p key={i} id={statementId} className="quiz-statement display mt-10 text-[clamp(1.7rem,3.4vw,2.8rem)] leading-[1.08]">
         {q.statement}
       </p>
 
@@ -161,5 +171,6 @@ export function Quiz({ questions, tx }: { questions: QuizQuestion[]; tx: QuizTex
         ) : null}
       </div>
     </div>
+    </>
   );
 }
