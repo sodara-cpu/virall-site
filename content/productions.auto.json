@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T01:08:24.651Z",
+ "genere_le": "2026-12-20T03:07:01.307Z",
  "productions": [
   {
    "slug": "lady-be-good-1943",
@@ -273,6 +273,56 @@
    "status": "soon",
    "publishedAt": null,
    "image": "auto_foch_fils_gendre_1914_1",
+   "links": [],
+   "enMissing": true
+  },
+  {
+   "slug": "dreyfus-picquart",
+   "brand": "epoques",
+   "title": {
+    "fr": "Dreyfus : 3 minutes pour acquitter le vrai traître"
+   },
+   "summary": {
+    "fr": "1894 : le capitaine Alfred Dreyfus, juif et alsacien, est condamné pour trahison sur un dossier secret que sa défense ne voit jamais. Dégradé, il est envoyé sur l'île du Diable, en Guyane. En 1896, le colonel Picquart, chef du renseignement, découvre que le vrai coupable est le commandant Esterhazy. Il prévient ses chefs. Selon Picquart, le général Gonse lui répond qu'il importe peu qu'un juif reste à l'île du Diable ; Gonse le niera. Picquart est éloigné en Tunisie, Esterhazy est acquitté en trois minutes, Picquart est arrêté."
+   },
+   "period": {
+    "fr": "1894 – 1896",
+    "en": "1894 – 1896"
+   },
+   "category": {
+    "fr": "Histoire",
+    "en": "History"
+   },
+   "format": "vertical",
+   "durationSec": 98,
+   "status": "soon",
+   "publishedAt": null,
+   "image": "auto_dreyfus_picquart_1",
+   "links": [],
+   "enMissing": true
+  },
+  {
+   "slug": "aeropostale",
+   "brand": "epoques",
+   "title": {
+    "fr": "La mer a rendu son bracelet, pas son secret"
+   },
+   "summary": {
+    "fr": "En 1998, un chalutier remonte au large de Marseille le bracelet d'argent de Saint-Exupéry, disparu en vol en 1944. Avant lui, la mer avait pris Mermoz (1936) et Guillaumet (1940). L'histoire complète des trois camarades : https://www.youtube.com/watch?v=3uJn7U0Ij0g"
+   },
+   "period": {
+    "fr": "1936 – 1998",
+    "en": "1936 – 1998"
+   },
+   "category": {
+    "fr": "Histoire",
+    "en": "History"
+   },
+   "format": "vertical",
+   "durationSec": null,
+   "status": "soon",
+   "publishedAt": null,
+   "image": "auto_aeropostale_1",
    "links": [],
    "enMissing": true
   }
@@ -2366,6 +2416,243 @@
      "title": "Indiqué par le fondateur (REPRISE.md"
     }
    ]
+  },
+  "dreyfus-picquart": {
+   "status": "review",
+   "updated": "2026-12-20",
+   "enMissing": true,
+   "established": {
+    "fr": [
+     "Un innocent pourrit au bagne",
+     "Ses chefs connaissent le vrai traître (1896)",
+     "Alfred Dreyfus, capitaine, juif et alsacien, condamné en 1894 pour trahison",
+     "Pendant le délibéré, les juges reçoivent en secret un dossier que la défense ne verra jamais",
+     "On lui arrache ses galons ; dans la foule, des cris de haine",
+     "Puis l'île du Diable, à vie",
+     "En 1896, le colonel Picquart dirige le renseignement",
+     "Un message déchiré de l'attaché militaire allemand le mène au commandant Esterhazy",
+     "Picquart compare son écriture avec le bordereau : c'est la même",
+     "Picquart partage les préjugés antisémites de son milieu",
+     "Mais il prévient ses chefs",
+     "Gonse niera ces propos",
+     "Picquart est envoyé en Tunisie",
+     "Le commandant Henry produit un faux",
+     "En 1898, Esterhazy est jugé, puis acquitté après trois minutes de délibéré",
+     "Dreyfus, lui, est toujours au bagne",
+     "Picquart est arrêté",
+     "Le faux est découvert ; Henry avoue et se suicide le lendemain",
+     "En 1899, Dreyfus est rejugé et condamné une seconde fois",
+     "Gracié dix jours plus tard, il est libéré, mais reste coupable aux yeux de la loi",
+     "Le 12 juillet 1906, la Cour de cassation l'innocente",
+     "Près de dix ans après l'alerte de Picquart",
+     "En 1894, on trouve une lettre anonyme qui offre des secrets militaires aux Allemands ; son écriture ressemble à celle de Dreyfus",
+     "Son service intercepte un message de l'ambassade d'Allemagne, adressé au commandant Esterhazy",
+     "Lui-même a des préjugés contre les juifs",
+     "Dans son service, un autre officier fabrique une fausse lettre qui accable Dreyfus",
+     "Accusé publiquement, Esterhazy est jugé",
+     "Picquart finit en prison pour avoir parlé",
+     "L'année suivante, des juges militaires rejugent Dreyfus ; malgré tout, ils le condamnent une seconde fois"
+    ]
+   },
+   "debated": {
+    "fr": [
+     "Gonse : « Mais qu'est-ce que cela vous fait que ce juif reste à l'île du Diable ? »",
+     "Il ajoute que l'affaire ne peut pas être rouverte : des généraux y sont mêlés",
+     "Selon Picquart, un général lui répond (…) ; ce général le niera"
+    ]
+   },
+   "references": [
+    {
+     "kind": "primaire",
+     "title": "Cour de cassation, arrêt du 12 juillet 1906 (annulation sans renvoi du jugement de Rennes)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Affaire Dreyfus »"
+    },
+    {
+     "kind": "article",
+     "title": "J. Reinach, Histoire de l'Affaire Dreyfus, t. 2 (1903) : Picquart informe Boisdeffre le 5 août 1896 puis Gonse"
+    },
+    {
+     "kind": "article",
+     "title": "Georgetown University, chronologie de l'affaire Dreyfus"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Affaire Dreyfus » (conseil de guerre, 22 décembre 1894)"
+    },
+    {
+     "kind": "article",
+     "title": "Georgetown University, chronologie"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Affaire Dreyfus » (« dossier secret » communiqué aux juges en chambre du conseil)"
+    },
+    {
+     "kind": "article",
+     "title": "Reinach, t. 1"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Affaire Dreyfus » (dégradation, cour de l'École militaire, 5 janvier 1895, cris « Mort aux juifs ! »)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Jewish Encyclopedia, « Dreyfus Case »"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Affaire Dreyfus » (déportation à vie en enceinte fortifiée, île du Diable, Guyane)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Georges Picquart » (chef de la Section de statistique depuis juillet 1895)"
+    },
+    {
+     "kind": "article",
+     "title": "Reinach, t. 2"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Jewish Encyclopedia, « Dreyfus Case » (le « petit bleu » de Schwartzkoppen à Esterhazy, mars 1896)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Georges Picquart » (fin août 1896)"
+    },
+    {
+     "kind": "article",
+     "title": "Ph. Oriol, « Le faux ami du capitaine Dreyfus. Picquart, l'affaire Dreyfus et ses mythes », Grasset, 2019"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Georges Picquart »"
+    },
+    {
+     "kind": "article",
+     "title": "Reinach, t. 2 (Boisdeffre le 5 août 1896, Gonse ensuite)"
+    },
+    {
+     "kind": "article",
+     "title": "Témoignage de Picquart (Cour de cassation 1899, I, p. 167, Rennes, I, p. 440), cité par Reinach, t. 2, p. 369"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Charles-Arthur Gonse »"
+    },
+    {
+     "kind": "article",
+     "title": "Témoignage de Picquart (Gonse invoque Mercier et Saussier), Reinach, t. 2"
+    },
+    {
+     "kind": "article",
+     "title": "Reinach, t. 2 (dépositions contradictoires de Gonse)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Georges Picquart » (mission de fin 1896, puis 4e régiment de tirailleurs en Tunisie)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Hubert-Joseph Henry » (« faux Henry », novembre 1896)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Affaire Dreyfus » (conseil de guerre, 10 et 11 janvier 1898)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Affaire Dreyfus » (retour en France en juin 1899)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Georges Picquart » (arrêté le 13 janvier 1898, forteresse du Mont-Valérien)"
+    },
+    {
+     "kind": "article",
+     "title": "Reinach, t. 3"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Hubert-Joseph Henry » (aveux le 30 août 1898, mort le 31 août au Mont-Valérien)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Procès de Rennes » (9 septembre 1899, 5 voix contre 2, dix ans, circonstances atténuantes)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Affaire Dreyfus » (grâce du président Loubet, 19 septembre 1899)"
+    },
+    {
+     "kind": "article",
+     "title": "Reinach, t. 5"
+    },
+    {
+     "kind": "primaire",
+     "title": "Cour de cassation, arrêt du 12 juillet 1906"
+    },
+    {
+     "kind": "article",
+     "title": "Calcul : 5 août 1896 (alerte à Boisdeffre) au 12 juillet 1906 = 9 ans et 11 mois"
+    },
+    {
+     "kind": "article",
+     "title": "Oriol (2019)"
+    },
+    {
+     "kind": "article",
+     "title": "Reinach"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Affaire Dreyfus » (rôle de l'antisémitisme)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Bordereau (affaire Dreyfus) » (lettre non signée trouvée à l'ambassade d'Allemagne, attribuée à Dreyfus sur l'écriture)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Jewish Encyclopedia, « Dreyfus Case » (petit bleu de Schwartzkoppen à Esterhazy, mars 1896, remis à la Section de statistique)"
+    },
+    {
+     "kind": "article",
+     "title": "Témoignage de Picquart, Reinach t. 2 p. 369 (le général Gonse)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Hubert-Joseph Henry » (Section de statistique, faux de novembre 1896)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Affaire Dreyfus » (dénonciation par Mathieu Dreyfus, novembre 1897, conseil de guerre de janvier 1898)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Georges Picquart » (poursuivi pour avoir communiqué le dossier à son avocat, emprisonné de juillet 1898 à juin 1899)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Procès de Rennes » (conseil de guerre, 9 septembre 1899)"
+    },
+    {
+     "kind": "article",
+     "title": "Oriol"
+    }
+   ]
+  },
+  "aeropostale": {
+   "status": "review",
+   "updated": "2026-12-20",
+   "enMissing": true,
+   "established": {
+    "fr": [],
+    "en": []
+   },
+   "references": []
   }
  },
  "images": {
@@ -2610,6 +2897,50 @@
    "licence": "Propriété de VIRALL",
    "ai": true,
    "reconstitution": true
+  },
+  "auto_dreyfus_picquart_1": {
+   "alt": {
+    "fr": "Reconstitution de la production « Dreyfus : 3 minutes pour acquitter le vrai traître »",
+    "en": "Reconstruction from the production \"Dreyfus : 3 minutes pour acquitter le vrai traître\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (dreyfus-picquart)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_dreyfus_picquart_2": {
+   "alt": {
+    "fr": "Reconstitution de la production « Dreyfus : 3 minutes pour acquitter le vrai traître »",
+    "en": "Reconstruction from the production \"Dreyfus : 3 minutes pour acquitter le vrai traître\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (dreyfus-picquart)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_aeropostale_1": {
+   "alt": {
+    "fr": "Reconstitution de la production « La mer a rendu son bracelet, pas son secret »",
+    "en": "Reconstruction from the production \"La mer a rendu son bracelet, pas son secret\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (aeropostale)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_aeropostale_2": {
+   "alt": {
+    "fr": "Reconstitution de la production « La mer a rendu son bracelet, pas son secret »",
+    "en": "Reconstruction from the production \"La mer a rendu son bracelet, pas son secret\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (aeropostale)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
   }
  },
  "publications": {
@@ -2635,6 +2966,28 @@
    ],
    "youtubeId": "0a3i3k2DhCg"
   },
+  "aeropostale": {
+   "publishedAt": "2026-12-19",
+   "links": [
+    {
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/shorts/G9VkR0IxXEU"
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DhJfSACBN79/"
+    },
+    {
+     "platform": "Facebook",
+     "url": "https://facebook.com/reel/1532966822029148"
+    },
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@virall.epoques/post/DhJfSfhAzjM"
+    }
+   ],
+   "youtubeId": "G9VkR0IxXEU"
+  },
   "cherbourg-1864": {
    "publishedAt": "2026-12-01",
    "links": [
@@ -2656,6 +3009,28 @@
     }
    ],
    "youtubeId": "QMVlfN5kbk0"
+  },
+  "dreyfus-picquart": {
+   "publishedAt": "2026-12-13",
+   "links": [
+    {
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/shorts/4VH5gy_Ojys"
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/Dg5fRrzB5iQ/"
+    },
+    {
+     "platform": "Facebook",
+     "url": "https://facebook.com/reel/1629763631790947"
+    },
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@virall.epoques/post/Dg5efBCz-jz"
+    }
+   ],
+   "youtubeId": "4VH5gy_Ojys"
   },
   "enfants-caches-saisonniers": {
    "publishedAt": "2026-11-27",
