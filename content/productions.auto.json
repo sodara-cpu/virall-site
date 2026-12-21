@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-20T03:07:01.307Z",
+ "genere_le": "2026-12-21T03:07:01.742Z",
  "productions": [
   {
    "slug": "lady-be-good-1943",
@@ -323,6 +323,31 @@
    "status": "soon",
    "publishedAt": null,
    "image": "auto_aeropostale_1",
+   "links": [],
+   "enMissing": true
+  },
+  {
+   "slug": "loizerolles",
+   "brand": "epoques",
+   "title": {
+    "fr": "Il est mort à la place de son fils"
+   },
+   "summary": {
+    "fr": "Paris, 7 thermidor an II. À la prison Saint-Lazare, on appelle « Loizerolles ». Le père et le fils y sont enfermés ensemble : c'est le père qu'on emmène. Sur l'acte d'accusation, il lit le prénom et l'âge de son fils, 22 ans. Il se tait. Il est exécuté le 26 juillet 1794, la veille de la chute de Robespierre. Ses paroles viennent du récit de son fils, en 1795. L'accusateur public Fouquier-Tinville a nié ce sacrifice, et l'historien Campardon lui a donné raison ; l'historien Wallon l'a réfuté, pièces du tribunal à l'appui."
+   },
+   "period": {
+    "fr": "1794 – 1795",
+    "en": "1794 – 1795"
+   },
+   "category": {
+    "fr": "Histoire",
+    "en": "History"
+   },
+   "format": "vertical",
+   "durationSec": 103,
+   "status": "soon",
+   "publishedAt": null,
+   "image": "auto_loizerolles_1",
    "links": [],
    "enMissing": true
   }
@@ -2653,6 +2678,63 @@
     "en": []
    },
    "references": []
+  },
+  "loizerolles": {
+   "status": "review",
+   "updated": "2026-12-21",
+   "enMissing": true,
+   "established": {
+    "fr": [
+     "Sur le papier, l'accusé est un autre : l'acte porte François-Simon Loizerolles fils, 22 ans",
+     "Presque chaque jour, un tribunal envoie des dizaines de prisonniers à la mort (juillet 1794)",
+     "Loizerolles, ancien magistrat, la soixantaine",
+     "Il est enfermé avec sa femme et son fils de 22 ans",
+     "On crie « Loizerolles » ; le fils croit son heure venue et court vers son père ; le gardien emmène le père",
+     "Le juge raye le prénom et corrige l'âge",
+     "Il est exécuté l'après-midi même",
+     "Un jour plus tard, Robespierre est renversé",
+     "Les prisons vont peu à peu s'ouvrir ; trois mois après, le fils est libre"
+    ]
+   },
+   "debated": {
+    "fr": [
+     "Il décide de se taire ; un ami l'avertit : « Vous allez vous perdre, et vous ne le sauverez pas »"
+    ]
+   },
+   "references": [
+    {
+     "kind": "article",
+     "title": "Wallon, Histoire du tribunal révolutionnaire de Paris, t. V, p. 137-141 (pièces W 451 et W 453)"
+    },
+    {
+     "kind": "article",
+     "title": "Campardon, Histoire du tribunal révolutionnaire de Paris, t. II, p. 118-122 et 471-474"
+    },
+    {
+     "kind": "article",
+     "title": "Wallon, t. V (listes des fournées de messidor et thermidor)"
+    },
+    {
+     "kind": "article",
+     "title": "Universalis, « Loi du 22 prairial an II » (1 376 morts en sept semaines environ)"
+    },
+    {
+     "kind": "article",
+     "title": "Procès de Fouquier-Tinville, imprimé de 1795, déposition de F.-S. Loizerolles (129e témoin)"
+    },
+    {
+     "kind": "article",
+     "title": "Campardon, t. II, p. 122 (le président aurait dû renvoyer le père et faire monter le fils)"
+    },
+    {
+     "kind": "article",
+     "title": "9 thermidor an II, 27 juillet 1794 (Campardon, t. II, p. 122)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Tribunal révolutionnaire »"
+    }
+   ]
   }
  },
  "images": {
@@ -2938,6 +3020,28 @@
    },
    "source": "production",
    "provenance": "Extrait des productions VIRALL Époques (aeropostale)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_loizerolles_1": {
+   "alt": {
+    "fr": "Reconstitution de la production « Il est mort à la place de son fils »",
+    "en": "Reconstruction from the production \"Il est mort à la place de son fils\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (loizerolles)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_loizerolles_2": {
+   "alt": {
+    "fr": "Reconstitution de la production « Il est mort à la place de son fils »",
+    "en": "Reconstruction from the production \"Il est mort à la place de son fils\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (loizerolles)",
    "licence": "Propriété de VIRALL",
    "ai": true,
    "reconstitution": true
