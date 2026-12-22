@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T03:07:01.742Z",
+ "genere_le": "2026-12-22T03:07:01.662Z",
  "productions": [
   {
    "slug": "lady-be-good-1943",
@@ -3275,6 +3275,28 @@
     }
    ],
    "youtubeId": "1V6K1kfWkmo"
+  },
+  "loizerolles": {
+   "publishedAt": "2026-12-21",
+   "links": [
+    {
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/shorts/OmV1jHFjbns"
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DhOABefBUiH/"
+    },
+    {
+     "platform": "Facebook",
+     "url": "https://facebook.com/reel/1169349126014592"
+    },
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@virall.epoques/post/DhN_0a5BDWB"
+    }
+   ],
+   "youtubeId": "OmV1jHFjbns"
   },
   "or-de-france-1940": {
    "publishedAt": "2026-12-07",
