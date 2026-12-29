@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T03:07:01.662Z",
+ "genere_le": "2026-12-29T03:07:01.509Z",
  "productions": [
   {
    "slug": "lady-be-good-1943",
@@ -348,6 +348,31 @@
    "status": "soon",
    "publishedAt": null,
    "image": "auto_loizerolles_1",
+   "links": [],
+   "enMissing": true
+  },
+  {
+   "slug": "gerboise-verte",
+   "brand": "epoques",
+   "title": {
+    "fr": "Putsch d'Alger : le général qui tenait la bombe"
+   },
+   "summary": {
+    "fr": "Avril 1961, Reggane, Sahara. Le général Jean Thiry prépare le quatrième essai nucléaire français, Gerboise verte, quand quatre généraux prennent Alger. Autour de lui, trois groupes disent non : des Algériens, après des décennies de droits inégaux, la répression de Sétif en 1945 et sept ans de guerre ; quatre généraux, qui refusent l'Algérie souveraine annoncée par de Gaulle ; et les appelés du contingent, qui refusent de suivre leurs officiers rebelles après l'appel du 23 avril. Le chef des rebelles, Challe, demande à Thiry de ne pas tirer. Le 25 avril à 6 h 05, la bombe explose, alors que, selon l'historien Maurice Vaïsse cité par Bruno Tertrais, les généraux ont décidé d'abandonner vers 2 heures. Les bilans de Sétif (de quelques milliers à plusieurs dizaines de milliers de morts algériens selon les historiens) et de la guerre (des centaines de milliers de morts) restent discutés. La demande de Challe est rapportée par le physicien Yves Rocard. Selon Bruno Tertrais, la bombe n'a jamais vraiment risqué de tomber aux mains des rebelles ; le tir devait aussi montrer l'autorité de Paris. Puissance : environ 1 kilotonne, pour 6 à 18 prévues."
+   },
+   "period": {
+    "fr": "1945 – 1961",
+    "en": "1945 – 1961"
+   },
+   "category": {
+    "fr": "Histoire",
+    "en": "History"
+   },
+   "format": "vertical",
+   "durationSec": 139,
+   "status": "soon",
+   "publishedAt": null,
+   "image": "auto_gerboise_verte_1",
    "links": [],
    "enMissing": true
   }
@@ -2735,6 +2760,192 @@
      "title": "Wikipédia (FR), « Tribunal révolutionnaire »"
     }
    ]
+  },
+  "gerboise-verte": {
+   "status": "review",
+   "updated": "2026-12-29",
+   "enMissing": true,
+   "established": {
+    "fr": [
+     "Au Sahara, le général Thiry, chef des essais, prépare une bombe atomique",
+     "À Alger, des généraux rebelles prennent le pouvoir",
+     "L'Algérie est française depuis cent trente ans (1830-1961)",
+     "Alors de Gaulle se prépare à laisser l'Algérie choisir son indépendance",
+     "Thiry est le général de la bombe au Sahara ; il dirige les essais nucléaires",
+     "Le 23 avril au soir, de Gaulle parle à la radio : « Françaises, Français, aidez-moi ! »",
+     "Les appelés l'écoutent sur leurs postes à transistors",
+     "Le 25 avril, à six heures cinq, la bombe explose",
+     "Puissance d'environ 1 kilotonne pour 6 à 18 prévues (description)",
+     "Gerboise verte est le quatrième essai nucléaire français (description)",
+     "Longtemps, les Algériens n'ont pas eu les mêmes droits que les Européens",
+     "Leur vote pesait moins",
+     "En 1945, à Sétif, une émeute, puis une répression terrible : des milliers de morts, surtout algériens",
+     "En 1954, le FLN prend les armes pour l'indépendance",
+     "La guerre est atroce : attentats, torture",
+     "Les appelés, des garçons du service militaire ; plus d'un million passent en Algérie (description)",
+     "Leur armée a déjà perdu l'Indochine",
+     "En une nuit, leurs parachutistes prennent Alger",
+     "Beaucoup refusent de suivre leurs officiers rebelles ; certains les arrêtent même",
+     "Le lendemain (24 avril), Thiry confirme le tir : ce sera à l'aube",
+     "Thiry a obéi à de Gaulle",
+     "L'année suivante, l'Algérie devient indépendante",
+     "Ce matin-là, dans le désert, des garçons de vingt ans étaient assis sous une bombe, pour un exercice, alors que le putsch était déjà perdu"
+    ]
+   },
+   "references": [
+    {
+     "kind": "article",
+     "title": "B. Tertrais, « A Nuclear Coup? », dans Nuclear Weapons Security Crises, 2013, p. 31-34"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR et EN), « Gerboise verte »"
+    },
+    {
+     "kind": "article",
+     "title": "M. Vaïsse, 1961 : Alger, le putsch (notice du SHD, bibliotheques-numeriques.defense.gouv.fr)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Putsch des généraux »"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Encyclopædia Universalis, B. Stora, « Algérie : la guerre d'Algérie »"
+    },
+    {
+     "kind": "article",
+     "title": "Herodote.net, A. Larané, « 1er novembre 1954 »"
+    },
+    {
+     "kind": "article",
+     "title": "B. Tertrais, « A Nuclear Coup? », dans Nuclear Weapons Security Crises, 2013, p. 29 (conférence de presse du 11 avril 1961, « État souverain »)"
+    },
+    {
+     "kind": "article",
+     "title": "Herodote.net, A. Dignat, « 21 avril 1961 »"
+    },
+    {
+     "kind": "article",
+     "title": "B. Tertrais, « A Nuclear Coup? », dans Nuclear Weapons Security Crises, 2013, p. 31 et 34"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Direction des centres d'expérimentations nucléaires »"
+    },
+    {
+     "kind": "article",
+     "title": "INA, Fresques, « Discours du 23 avril 1961 » (transcription)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (EN), « Algiers putsch of 1961 » (« Battle of the Transistors », d'après A. Horne, The French Army and Politics, 1984, p. 82)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Encyclopædia Universalis, B. Stora (« les appelés, à l'écoute du transistor »)"
+    },
+    {
+     "kind": "article",
+     "title": "B. Tertrais, « A Nuclear Coup? », dans Nuclear Weapons Security Crises, 2013, p. 38"
+    },
+    {
+     "kind": "article",
+     "title": "B. Tertrais, « A Nuclear Coup? », dans Nuclear Weapons Security Crises, 2013, p. 40"
+    },
+    {
+     "kind": "article",
+     "title": "B. Tertrais, « A Nuclear Coup? », dans Nuclear Weapons Security Crises, 2013, p. 32-33"
+    },
+    {
+     "kind": "institution",
+     "title": "S. Thénault et G. Pervillé, table ronde du Sénat, 2012 (senat.fr/ga/ga105)"
+    },
+    {
+     "kind": "article",
+     "title": "D. Lefeuvre, Clio n° 1, 1995 (journals.openedition.org/clio/524)"
+    },
+    {
+     "kind": "institution",
+     "title": "Statut de l'Algérie du 20 septembre 1947 (double collège à nombre égal d'élus), d'après T. Shepard et M. Levallois, Sénat 2012"
+    },
+    {
+     "kind": "article",
+     "title": "D. Lefeuvre, Clio n° 1, 1995"
+    },
+    {
+     "kind": "article",
+     "title": "constitution de 1958 (mjp.univ-perp.fr/constit/dz1958.htm)"
+    },
+    {
+     "kind": "article",
+     "title": "J.-P. Peyroulou, « Le cas de Sétif-Kherrata-Guelma (mai 1945) », Sciences Po, Mass Violence and Resistance"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Massacres de Sétif, Guelma et Kherrata »"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (EN), « Toussaint Rouge »"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Guerre d'Algérie »"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Encyclopædia Universalis, B. Stora (1 300 000 soldats de 1955 à 1962)"
+    },
+    {
+     "kind": "article",
+     "title": "Question écrite AN n° 9784, 16e législature (près de 1,5 million d'appelés)"
+    },
+    {
+     "kind": "article",
+     "title": "Herodote.net, A. Dignat, « 21 avril 1961 » (officiers vaincus en Indochine refusant de perdre l'Algérie)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Guerre d'Indochine » (Diên Biên Phu, mai 1954)"
+    },
+    {
+     "kind": "article",
+     "title": "B. Tertrais, « A Nuclear Coup? », dans Nuclear Weapons Security Crises, 2013, p. 32"
+    },
+    {
+     "kind": "article",
+     "title": "M. Loris Rodionoff, « L'insoumission pendant la guerre d'Algérie », Éditions de la Sorbonne, 2023 (« des officiers qui sont enfermés par leurs hommes »)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Putsch des généraux » (2e et 8e RPIMa, 14e BCA qui arrête ses officiers)"
+    },
+    {
+     "kind": "article",
+     "title": "B. Tertrais, « A Nuclear Coup? », dans Nuclear Weapons Security Crises, 2013, p. 35 et 37"
+    },
+    {
+     "kind": "article",
+     "title": "B. Tertrais, « A Nuclear Coup? », dans Nuclear Weapons Security Crises, 2013, p. 36-41"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Wikipédia (FR), « Putsch des généraux » (Thiry, ami de Challe, reste fidèle au gouvernement)"
+    },
+    {
+     "kind": "encyclopedie",
+     "title": "Encyclopædia Universalis, B. Stora (accords d'Évian, 18 mars 1962)"
+    },
+    {
+     "kind": "article",
+     "title": "Question écrite AN n° 14650 (accession à l'indépendance le 2 juillet 1962)"
+    },
+    {
+     "kind": "article",
+     "title": "B. Tertrais, « A Nuclear Coup? », dans Nuclear Weapons Security Crises, 2013, p. 38-39"
+    }
+   ]
   }
  },
  "images": {
@@ -3045,6 +3256,28 @@
    "licence": "Propriété de VIRALL",
    "ai": true,
    "reconstitution": true
+  },
+  "auto_gerboise_verte_1": {
+   "alt": {
+    "fr": "Reconstitution de la production « Putsch d'Alger : le général qui tenait la bombe »",
+    "en": "Reconstruction from the production \"Putsch d'Alger : le général qui tenait la bombe\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (gerboise-verte)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
+  },
+  "auto_gerboise_verte_2": {
+   "alt": {
+    "fr": "Reconstitution de la production « Putsch d'Alger : le général qui tenait la bombe »",
+    "en": "Reconstruction from the production \"Putsch d'Alger : le général qui tenait la bombe\""
+   },
+   "source": "production",
+   "provenance": "Extrait des productions VIRALL Époques (gerboise-verte)",
+   "licence": "Propriété de VIRALL",
+   "ai": true,
+   "reconstitution": true
   }
  },
  "publications": {
@@ -3205,6 +3438,28 @@
     }
    ],
    "youtubeId": "qQj9fC0cU5U"
+  },
+  "gerboise-verte": {
+   "publishedAt": "2026-12-28",
+   "links": [
+    {
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/shorts/sTM2CdLU9tM"
+    },
+    {
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DhgHZzeh5PT/"
+    },
+    {
+     "platform": "Facebook",
+     "url": "https://facebook.com/reel/3579451895570986"
+    },
+    {
+     "platform": "Threads",
+     "url": "https://www.threads.com/@virall.epoques/post/DhgGrx8qK41"
+    }
+   ],
+   "youtubeId": "sTM2CdLU9tM"
   },
   "guillaumet-andes-1930": {
    "publishedAt": "2026-12-03",
